@@ -1,4 +1,3 @@
-## Installation
 There are two ways you can install this library:
 * Add the JAR once per Integration Server package
 * Share a single copy of the JAR across Integration Server packages either for a single Integration Server instance or for the entire installation
