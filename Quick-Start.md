@@ -33,6 +33,8 @@ public static final void addNumToList(IData pipeline) throws ServiceException {
 }
 ```
 
-and add the appropriate imports.
+and add the appropriate source code imports.
+
+Switch to the Input/Output tab and add _num1_ and _num2_ as two input strrings and _max_ as an output string.
 
 After saving the changes, you're ready to run the service and test it.
