@@ -1,6 +1,6 @@
-* Home [Home]
-* Quick Start [Quick Start]
+* [Home] (Home)
+* [Quick Start] (Quick Start)
 * Reference
-** Motivation
-** How-To Cheat Sheet 
-* Installation [Installation]
+  * Motivation
+  * How-To Cheat Sheet 
+* [Installation] (Installation) 
