@@ -110,7 +110,7 @@ The following example sets an Integer value of 900 to the _releaseYear_ entry:
 document.entry("releaseYear").put(2016);
 ```
 
-If you prefer compile safety to ensure the type you provide is actually the one you intended, you may use _entryOf_ with the specific type to store:
+If you prefer compile safety to ensure the type you provide is indeed the one you intended, you may use _entryOf_ with the specific type to store:
 ```java
 Integer releaseYear= 2016;
 // possibly more code in between
