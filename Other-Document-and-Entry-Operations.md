@@ -1,0 +1,42 @@
+
+## Removing an Entry
+
+Invoke the ``remove`` method in the entry:
+```java
+document.entry("releaseYear").remove();
+```
+
+The typed entry references also allow you to remove an entry. However, note that the type and its conversion is not taken into account. For instance, invoking ``document.entryOfInteger("releaseYear").remove()`` removes the entry even if the value was actually an enum.
+
+## Checking whether a Key Exists
+
+If all you want is to check whether it exists, then use this:
+```java
+document.containsKey("description")
+```
+
+If after checking for existence you'll retrieve the value, it's better to use a combination of ``isAssigned()`` and ``getVal()`` as shown in the example in [Editing Documents and Entries](Editing Documents and Entries).
+
+## Getting all keys and entries
+
+The following example prints all keys in upper case. (This example shows code in Java 6. Simplifications may be achieved with higher versions.)
+```java
+List<String> upperCased = new ArrayList<String>();
+for(String key: document.getKeys()) {
+   upperCased.add(key.toUpperCase());
+}
+```
+
+## Getting all entries
+
+Sometimes is necessary to get all entries for the implementation of a sophisticated Java service, such as one that copies entries from one document to another.
+
+In Java 7, you'd do something like this:
+```java
+try (DocEntryIterableResource entries = document.getEntries()) {
+    for (KeyValue entry : entries) {
+       anotherDocument.entry(entry.getKey()).put(entry.getValue());
+    }
+}
+
+Note that (unfortunately) we needed to not only iterate on the entries but also surround it with a try-with resources block. This is necessary because internally IDataCursor instances are used.
