@@ -49,7 +49,7 @@ The following entryOf* methods are available:
   * ``entryOfString``: for a String
   * ``entryOfBoolean``: for a Boolean
   * ``entryOfInteger``: for an Integer. Convenience methods for other numerical types are provided.
-  * ``entry_: 
+  * ``entry``: with the 
 * ``entryOfDocument``: an entry containing a nested document
 * Collections, which are similar to the scalar version but end in plural - with an "s" at the end
   * ``entryOfStrings``: for a string collection
