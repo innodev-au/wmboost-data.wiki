@@ -74,7 +74,7 @@ Similarly to the boolean example, if the entry value is already an instance of R
 
 **Note:** Internally, wm-boost-data leverages conversion functionality from the Spring library.
 
-### Options for retrieving a value
+### Options for Retrieving a Value
 
 The entry interfaces contain multiple _get*_ methods:
 
