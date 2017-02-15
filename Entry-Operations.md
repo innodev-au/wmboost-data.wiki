@@ -1,4 +1,4 @@
-### Retrieving Entry Values
+# Retrieving Entry Values
 Entries are associated to a type, such as String, Boolean or List<String>. An important feature is the automatic type conversion while retrieving an entry's value. This example retrieves the value of _active_ as a boolean:
 ```java
 boolean isActive = document.entryOfBoolean("active").getNonNullVal();
@@ -61,7 +61,7 @@ if (originalEntry.isAssigned()) {
 
 One of the advantages of this approach is that it's more refactor-safe. If you decided to rename the input variable _original_ to something like _originalValue_, you'd only need to change it once, even though it's referenced in two places.
 
-### Putting Entry Values
+# Putting Entry Values
 
 When you put an entry value:
 * if the entry didn't exist, a new entry is created and the value assigned
@@ -71,6 +71,7 @@ There are two methods:
 * ``put``: puts the provided value as is
 * ``putConverted``: converts the provided value and puts the converted value
 
+### put
 Similarly, to get an entry, you first invoke an _entry*_ method and then invoke a put* method.
 
 The following example sets an Integer value of 900 to the _releaseYear_ entry:
@@ -85,6 +86,8 @@ Integer releaseYear= 2016;
 document.entryOfInteger("releaseYear").put(releaseYear);
 ```
 This will prevent accidentally using another type, such as Float when _releaseYear_ was assigned.
+
+### putConverted
 
 The _putConverted_ method is used to automatically convert a value to the desired type, especially as String, which is very common in webMethods documents. 
 
