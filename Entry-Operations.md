@@ -124,6 +124,7 @@ public static final void getMaxNum(IData pipeline) throws ServiceException {
 	  
 	pipeDoc.entryOfBigDecimal("max").put(max); 
     }
+
 }
 ```
 
