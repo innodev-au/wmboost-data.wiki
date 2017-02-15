@@ -99,6 +99,12 @@ When you put an entry value:
 * if the entry didn't exist, a new entry is created and the value assigned
 * if the entry already exists, the previous value is replaced
 
+There are two methods:
+* ``put``: puts the provided value as is
+* ``putConverted``: converts the provided value and puts the converted value
+
+Similarly to getting an entry, you first invoke an _entry_ method and then invoke one of the put* methods.
+
 The following example sets an Integer value of 900 to the _releaseYear_ entry:
 ```java
 document.entry("releaseYear").put(2016);
