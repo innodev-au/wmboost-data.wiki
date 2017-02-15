@@ -4,7 +4,7 @@ webMethods supports nested documents. wmboost-data makes it easier to manipulate
 Let's assume we want to represent a simplified invoice. The invoice is linked to a client, which is a nested document.
 * id: A654
 * dateTime: 2017-02-12T05:00:00Z
-* totalAmount: 340
+* totalAmount: 340.00
 * client
   * id: AC880
   * businessName: ACME
