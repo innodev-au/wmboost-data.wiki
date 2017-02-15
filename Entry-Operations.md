@@ -125,6 +125,9 @@ public static final void getMaxNum(IData pipeline) throws ServiceException {
 	pipeDoc.entryOfBigDecimal("max").put(max); 
     }
 }
+```
+
+Notice that we can simply call ``listEntry.getVal()`` and directly iterate over the list.
 
 This implementation returns nothing when the list is not provided (which may be appropriate for the implementation of certain transformers). Also, null values in the list are allowed. A decision was made to return null if all values were null - we could've not assigned _max_ otherwise.
-```
+
