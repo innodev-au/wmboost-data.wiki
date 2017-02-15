@@ -44,7 +44,7 @@ There are two steps in retrieving a value:
 In the example, the entry could've been stored as a string or a Boolean object. If it's stored as a Boolean object, the value is returned as is. If it's stored as a string, the value is converted to Boolean when the get* method is invoked. Possible (case-insensitive) values include: "true", "false", "yes", "no", "on", "off", "0" and "1". To make the behaviour predictable, an invalid string value throws a conversion exception. This exception automatically indicates the entry's key, which makes troubleshooting easier.
 
 ### Entry Types
-The following entryOf* methods are available:
+The following _entry*_ methods are available:
 * Scalar
   * ``entryOfString``: for a String
   * ``entryOfBoolean``: for a Boolean
