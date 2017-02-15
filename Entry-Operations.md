@@ -131,5 +131,5 @@ Notice that we can simply call ``listEntry.getVal()`` and directly iterate over 
 
 This implementation returns nothing when the list is not provided (which may be appropriate for the implementation of certain transformers). Also, null values in the list are allowed. A decision was made to return null if all values were null - we could've not assigned _max_ otherwise.
 
-We could've simplified the code if had used Java 8 features but since the library is compatible with older Java versions, this example is more verbose.
+We could've simplified the code if had used Java 8 features but since the library is compatible with older Java versions, we show examples that also work in those versions.
 
