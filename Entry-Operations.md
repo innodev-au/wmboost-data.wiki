@@ -15,14 +15,16 @@ The following _entry*_ methods are available:
   * ``entryOfString``: for a String
   * ``entryOfBoolean``: for a Boolean
   * ``entryOfInteger``: for an Integer. Convenience methods for other numerical types are provided.
+  * some others
   * ``entry``: for the conversion of other classes
 * ``entryOfDocument``: an entry containing a nested document
 * Collections, which are similar to the scalar version but end in plural - with an "s" at the end
   * ``entryOfStrings``: for a string collection
   * ``entryOfBooleans``: for a boolean collection
   * ``entryOfDocuments``:  for a _Document_ collection
+  * some others
   * ``entryOfCollection``: similar to _entry_, as it allows you to specify a type
-  * and so forth
+  * 
 
 The ``entry`` and ``entryOfCollection`` methods allow specifying a class for which a convenience class is not provided. The following types are supported:
 * Enums
