@@ -29,13 +29,17 @@ for(String key: document.getKeys()) {
 
 ## Getting All Entries
 
-Sometimes is necessary to get all entries for the implementation of a sophisticated Java service, such as one that copies entries from one document to another.
+Sometimes is necessary to get all entries for the implementation of a sophisticated Java service, such as one that copies entries that start with an underscore from one document to another.
 
 In Java 7, you'd do something like this:
 ```java
 try (DocEntryIterableResource entries = document.getEntries()) {
     for (KeyValue entry : entries) {
-       anotherDocument.entry(entry.getKey()).put(entry.getValue());
+        String key = entry.getKey();
+        if (key.startsWith("_")) {
+            anotherDocument.entry().put(entry.getValue());
+        }
+
     }
 }
 ```
