@@ -1,4 +1,4 @@
-### Documents and Entries
+## Concepts
 
 A document is a concept in webMethods that allows retrieving and manipulating data associated to an entity or group.
 
@@ -8,7 +8,7 @@ A document consists of entries. An **entry** is a key/value pair. For instance, 
 * active: true
 * releaseYear: 2016
 
-### Document
+### Document Interface
 In wmboost-data, the main interface is ``Document``, which represents an Integration Server document.
 
 In order to get a _Document_ instance you may wrap an existing _IData_ instance. You would do that typically when implementing a custom Integration Server Java service, as in:
@@ -43,7 +43,7 @@ There are two steps in retrieving a value:
 
 In the example, the entry could've been stored as a string or a Boolean object. If it's stored as a Boolean object, the value is returned as is. If it's stored as a string, the value is converted to Boolean when the get* method is invoked. Possible (case-insensitive) values include: "true", "false", "yes", "no", "on", "off", "0" and "1". To make the behaviour predictable, an invalid string value throws a conversion exception. This exception automatically indicates the entry's key, which makes troubleshooting easier.
 
-### Entry Types
+### Entry Interfaces
 The following _entry*_ methods are available:
 * Scalar
   * ``entryOfString``: for a String
@@ -128,5 +128,3 @@ Integer releaseYear= 2016;
 // possibly more code in between
 document.entryOfString("releaseYear").putConverted(releaseYear);
 ```
-
- 
