@@ -3,7 +3,7 @@
 * User Guide
   * [Motivation] (Motivation)
   * [Documents] (Documents and Entries)
-  * [Entries] (Entries)
+  * [Entry Operations] (Entry Operations)
   * [Other Operations] (Other Document and Entry Operations)
   * [Nested Documents] (Nested Documents)
   * [How-To Cheat Sheet] (How-To Cheat Sheet)
