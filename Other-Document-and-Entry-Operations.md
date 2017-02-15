@@ -20,11 +20,11 @@ document.containsKey("description")
 
 If after checking for existence you'll retrieve the value, it's better to use a combination of ``isAssigned()`` and ``getVal()`` as shown in the example in [Editing Documents and Entries](Editing Documents and Entries).
 
-### Getting all Keys and Entries
+### Getting all Entry Keys
 
-The following example prints all keys in upper case. (This example shows code in Java 6. Simplifications may be achieved with higher versions.)
+The following example gets the keys of all entries and collects the upper-cased version in a set. (This example shows code in Java 6. Simplifications may be achieved with higher versions.)
 ```java
-List<String> upperCased = new ArrayList<String>();
+Set<String> upperCased = new HashSet<String>();
 for(String key: document.getKeys()) {
    upperCased.add(key.toUpperCase());
 }
