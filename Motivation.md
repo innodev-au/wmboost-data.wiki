@@ -10,4 +10,6 @@ It provides an abstraction for Integration Server documents. Compared to coding 
 
 ## Some Limitations of Out-of-the-box Classes
 
-TODO
+* Nested documents
+* Collections
+* TO DO
