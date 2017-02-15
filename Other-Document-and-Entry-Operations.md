@@ -1,16 +1,19 @@
+### Removing entries
 
-### Removing an Entry
-
-Invoke the ``remove`` method in the entry:
+Invoke the ``remove`` method to remove an entry:
 ```java
 document.entry("releaseYear").remove();
 ```
 
 The typed entry references also allow you to remove an entry. However, note that the type and its conversion is not taken into account. For instance, invoking ``document.entryOfInteger("releaseYear").remove()`` removes the entry even if the value was actually an enum.
 
-### Checking whether a Key Exists
+To remove all entries in a document, invoke:
+```java
+document.clear();
+```
+### Checking whether an Entry Exists
 
-If all you want is to check whether it exists, then use this:
+If all you want is to check whether an entry with a key, such as _description_ exists, then use this:
 ```java
 document.containsKey("description")
 ```
