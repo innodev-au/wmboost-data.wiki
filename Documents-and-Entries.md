@@ -49,7 +49,7 @@ The following _entry*_ methods are available:
   * ``entryOfString``: for a String
   * ``entryOfBoolean``: for a Boolean
   * ``entryOfInteger``: for an Integer. Convenience methods for other numerical types are provided.
-  * ``entry``: with the 
+  * ``entry``: for the conversion of other classes
 * ``entryOfDocument``: an entry containing a nested document
 * Collections, which are similar to the scalar version but end in plural - with an "s" at the end
   * ``entryOfStrings``: for a string collection
@@ -83,7 +83,7 @@ The entry interfaces contain multiple _get*_ methods:
 * ``getValOrDefault``: use it to retrieve an optional value. If the entry doesn't exist, the provided default value is returned.
 * ``getValOrNull``: use it when you don't know if the entry exists. A null value is returned when either the entry doesn't exist or the actual entry value is null. Because there's no differentiation between those two cases, this method is not used as often as other alternatives.
 
-When you want to optionally retrieve values, you may use a combination of ``DocEntry.isAssigned()`` and ``getVal()``. For example, the following code is a snippet of a transformer that takes a string and returns a lower-case version. If the string is not provided, the pipeline is not modified. If the value is null, null is returned:
+When you want to optionally retrieve values, you may use a combination of ``isAssigned()`` and ``getVal()``. For example, the following code is a snippet of a transformer that takes a string and returns a lower-case version. If the string is not provided, the pipeline is not modified. If the value is null, null is returned:
 ```java
 DocEntry<String> originalEntry = pipelineDoc.entryOfString("original");
 if (originalEntry.isAssigned()) {
