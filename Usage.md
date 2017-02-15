@@ -5,7 +5,6 @@ A document is a concept in webMethods that allows retrieving and manipulating da
 A document consists of entries. An **entry** is a key/value pair. For instance, a document representing a product may have the following entries:
 * manufacturer: ACME
 * name: Wonder Washing Machine
-* produced: 900
 * active: true
 * releaseYear: 2016
 
@@ -111,7 +110,7 @@ Integer releaseYear= 2016;
 // possibly more code in between
 document.entryOfInteger("releaseYear").put(releaseYear);
 ```
-This will prevent accidentally using another type, such as Float when _produced_ was assigned.
+This will prevent accidentally using another type, such as Float when _releaseYear_ was assigned.
 
 The _putConverted_ method is used to automatically convert a value to the desired type, especially as String, which is very common in webMethods documents. 
 
