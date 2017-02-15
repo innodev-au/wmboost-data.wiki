@@ -2,7 +2,7 @@
 * [Quick Start] (Quick Start)
 * User Guide
   * [Motivation] (Motivation)
-  * [Documents] (Documents and Entries)
+  * [Documents] (Documents)
   * [Entry Operations] (Entry Operations)
   * [Other Operations] (Other Document and Entry Operations)
   * [Nested Documents] (Nested Documents)
