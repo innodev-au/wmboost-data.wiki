@@ -58,7 +58,7 @@ The following entryOf* methods are available:
   * ``entryOfCollection``: similar to _entry_, as it allows you to specify a type
   * and so forth
 
-The ``_entry_`` and ``_entryOfCollection_`` methods allow specifying a class for which a convenience class is not provided. The following types are supported:
+The ``entry`` and ``entryOfCollection`` methods allow specifying a class for which a convenience class is not provided. The following types are supported:
 * Enums
 * Other classes, such as AtomicLong, File
 * For any other class, including domain classes such as Product or Customer, you may retrieve the value with the cast done automatically for you. However, no conversion is performed. If you need to support other types, you may change the  default conversion service. Refer to the advanced section in this documentation for more details.
