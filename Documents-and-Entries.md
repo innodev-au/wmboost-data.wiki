@@ -63,8 +63,6 @@ The ``entry`` and ``entryOfCollection`` methods allow specifying a class for whi
 * Other classes, such as AtomicLong, File
 * For any other class, including domain classes such as Product or Customer, you may retrieve the value with the cast done automatically for you. However, no conversion is performed. If you need to support other types, you may change the  default conversion service. Refer to the advanced section in this documentation for more details.
 
-Internally, wm-boost-data leverages conversion functionality from the Spring library.
-
 The following example retrieves the value of an enum:
 ```java
 import java.math.RoundingMode;
@@ -73,6 +71,8 @@ RoundingMode mode = document.entry("roundingMode", RoundingMode.class).getNonNul
 ```
 
 Similarly to the boolean example, if the entry value is already an instance of RoundingMode, it's returned as is. If the entry is a String, the library attempts to convert the value. Values such "CEILING" and "FLOOR" would return the equivalent RoundingMode instance. A value such as "NOT_SURE" would throw a conversion exception. 
+
+Note: Internally, wm-boost-data leverages conversion functionality from the Spring library.
 
 ### Options for retrieving a value
 
