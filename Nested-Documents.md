@@ -3,7 +3,7 @@ webMethods supports nested documents. wmboost-data makes it easier to manipulate
 ### Nested Document Example
 Let's assume we want to represent a simplified invoice. The invoice is linked to a client, which is a nested document.
 * id: A654
-* dateTime: 2017-02-12
+* date: 2017-02-12
 * totalAmount: 340.00
 * client
   * id: AC880
@@ -21,7 +21,7 @@ client.entry("email").put("acme@example.org");
 
 Document invoice = Documents.create();
 invoice.entry("id").put("A654");
-invoice.entry("dateTime").put("2017-02-12");
+invoice.entry("date").put("2017-02-12");
 invoice.entryOfBigDecimal("totalAmount").putConverted("340.00");
 invoice.entryOfDocument("client").put(client);
 ```
