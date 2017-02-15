@@ -1,5 +1,5 @@
 
-## Removing an Entry
+### Removing an Entry
 
 Invoke the ``remove`` method in the entry:
 ```java
@@ -8,7 +8,7 @@ document.entry("releaseYear").remove();
 
 The typed entry references also allow you to remove an entry. However, note that the type and its conversion is not taken into account. For instance, invoking ``document.entryOfInteger("releaseYear").remove()`` removes the entry even if the value was actually an enum.
 
-## Checking whether a Key Exists
+### Checking whether a Key Exists
 
 If all you want is to check whether it exists, then use this:
 ```java
@@ -17,7 +17,7 @@ document.containsKey("description")
 
 If after checking for existence you'll retrieve the value, it's better to use a combination of ``isAssigned()`` and ``getVal()`` as shown in the example in [Editing Documents and Entries](Editing Documents and Entries).
 
-## Getting all Keys and Entries
+### Getting all Keys and Entries
 
 The following example prints all keys in upper case. (This example shows code in Java 6. Simplifications may be achieved with higher versions.)
 ```java
@@ -27,7 +27,7 @@ for(String key: document.getKeys()) {
 }
 ```
 
-## Getting All Entries
+### Getting All Entries
 
 Sometimes is necessary to get all entries for the implementation of a sophisticated Java service, such as one that copies entries that start with an underscore from one document to another.
 
