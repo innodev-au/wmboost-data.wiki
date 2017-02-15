@@ -39,7 +39,6 @@ try (DocEntryIterableResource entries = document.getEntries()) {
         if (key.startsWith("_")) {
             anotherDocument.entry().put(entry.getValue());
         }
-
     }
 }
 ```
