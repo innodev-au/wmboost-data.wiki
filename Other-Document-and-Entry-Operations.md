@@ -38,5 +38,6 @@ try (DocEntryIterableResource entries = document.getEntries()) {
        anotherDocument.entry(entry.getKey()).put(entry.getValue());
     }
 }
+```
 
-Note that (unfortunately) we needed to not only iterate on the entries but also surround it with a try-with resources block. This is necessary because internally IDataCursor instances are used.
+Note that (unfortunately) we needed to not only iterate on the entries but also surround it with a try-with resources block. This is necessary because IDataCursor instances are used internally .
