@@ -27,7 +27,7 @@ for(String key: document.getKeys()) {
 }
 ```
 
-## Getting all Entries
+## Getting All Entries
 
 Sometimes is necessary to get all entries for the implementation of a sophisticated Java service, such as one that copies entries from one document to another.
 
