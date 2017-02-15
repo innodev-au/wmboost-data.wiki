@@ -39,7 +39,7 @@ boolean isActive = document.entryOfBoolean("active").getNonNullVal();
 ```
 There are two steps in retrieving a value:
 * An ``entry*`` method retrieves a reference to an entry
-* A ``get*`` method retrieves the entry's value. This is done though a conversion, if necessary
+* A ``get*`` method retrieves the entry's value. This is done through a conversion, if necessary
 
 In the example, the entry could've been stored as a string or a Boolean object. If it's stored as a Boolean object, the value is returned as is. If it's stored as a string, the value is converted to Boolean when the get* method is invoked. Possible (case-insensitive) values include: "true", "false", "yes", "no", "on", "off", "0" and "1". To make the behaviour predictable, an invalid string value throws a conversion exception. This exception automatically indicates the entry's key, which makes troubleshooting easier.
 
@@ -72,7 +72,7 @@ import java.math.RoundingMode;
 RoundingMode mode = document.entry("roundingMode", RoundingMode.class).getNonNullVal();
 ```
 
-Similary to the boolean example, if the entry value is already an instance of RoundingMode, it's returned as is. If the entry is a String, the library attempts to convert the value. Values such "CEILING" and "FLOOR" would return the equivalent RoundingMode instance. A value such as "NOT_SURE" would throw a conversion exception. 
+Similarly to the boolean example, if the entry value is already an instance of RoundingMode, it's returned as is. If the entry is a String, the library attempts to convert the value. Values such "CEILING" and "FLOOR" would return the equivalent RoundingMode instance. A value such as "NOT_SURE" would throw a conversion exception. 
 
 ### Options for retrieving a value
 
@@ -103,7 +103,7 @@ There are two methods:
 * ``put``: puts the provided value as is
 * ``putConverted``: converts the provided value and puts the converted value
 
-Similarly to getting an entry, you first invoke an _entry_ method and then invoke one of the put* methods.
+Similarly, to get an entry, you first invoke an _entry*_ method and then invoke a put* method.
 
 The following example sets an Integer value of 900 to the _releaseYear_ entry:
 ```java
