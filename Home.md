@@ -3,3 +3,9 @@
 ## Supported webMethods Versions
 
 Supports webMethods versions that run on Java 6 or higher.
+
+## Getting Started
+
+Refer to the [Quick Start] (Quick Start) section.
+
+Once you've become familiar with the basics, have a read of the User Guide section.
