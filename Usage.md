@@ -1,0 +1,125 @@
+### Documents and Entries
+
+A document is a concept in webMethods that allows retrieving and manipulating data associated to an entity or group.
+
+A document consists of entries. An **entry** is a key/value pair. For instance, a document representing a product may have the following entries:
+* manufacturer: ACME
+* name: Wonder Washing Machine
+* produced: 900
+* active: true
+* releaseYear: 2016
+
+### Document
+In wmboost-data, the main interface is ``Document``, which represents an Integration Server document.
+
+In order to get a _Document_ instance you may wrap an existing _IData_ instance. You would do that typically when implementing a custom Integration Server Java service, as in:
+```java
+public static final void addNumToList(IData pipeline) throws ServiceException {
+    Document pipeDoc = Documents.wrap(pipeline);
+    // do something with the document
+}
+```
+
+You may also create a new document like this:
+```java
+Document doc1 = Documents.create();
+// do something with the document
+```
+
+_Document_ contains methods to:
+* retrieve the value for an entry
+* set the value for an entry
+* determine whether an entry with a given key exists
+* get all keys and get all entries
+* remove an entry and clear all entries
+
+### Retrieving Entry Values
+Entries are associated to a type, such as String, Boolean or List<String>. An important feature is the automatic type conversion while retrieving an entry's value. This example retrieves the value of _active_ as a boolean:
+```java
+boolean isActive = document.entryOfBoolean("active").getNonNullVal();
+```
+There are two steps in retrieving a value:
+* An ``entry*`` method retrieves a reference to an entry
+* A ``get*`` method retrieves the entry's value. This is done though a conversion, if necessary
+
+In the example, the entry could've been stored as a string or a Boolean object. If it's stored as a Boolean object, the value is returned as is. If it's stored as a string, the value is converted to Boolean when the get* method is invoked. Possible (case-insensitive) values include: "true", "false", "yes", "no", "on", "off", "0" and "1". To make the behaviour predictable, an invalid string value throws a conversion exception. This exception automatically indicates the entry's key, which makes troubleshooting easier.
+
+### Entry Types
+The following entryOf* methods are available:
+* Scalar
+  * ``entryOfString``: for a String
+  * ``entryOfBoolean``: for a Boolean
+  * ``entryOfInteger``: for an Integer. Convenience methods for other numerical types are provided.
+  * ``entry_: 
+* ``entryOfDocument``: an entry containing a nested document
+* Collections, which are similar to the scalar version but end in plural - with an "s" at the end
+  * ``entryOfStrings``: for a string collection
+  * ``entryOfBooleans``: for a boolean collection
+  * ``entryOfDocuments``:  for a _Document_ collection
+  * ``entryOfCollection``: similar to _entry_, as it allows you to specify a type
+  * and so forth
+
+The ``_entry_`` and ``_entryOfCollection_`` methods allow specifying a class for which a convenience class is not provided. The following types are supported:
+* Enums
+* Other classes, such as AtomicLong, File
+* For any other class, including domain classes such as Product or Customer, you may retrieve the value with the cast done automatically for you. However, no conversion is performed. If you need to support other types, you may change the  default conversion service. Refer to the advanced section in this documentation for more details.
+
+Internally, wm-boost-data leverages conversion functionality from the Spring library.
+
+The following example retrieves the value of an enum:
+```java
+import java.math.RoundingMode;
+...
+RoundingMode mode = document.entry("roundingMode", RoundingMode.class).getNonNullVal();
+```
+
+Similary to the boolean example, if the entry value is already an instance of RoundingMode, it's returned as is. If the entry is a String, the library attempts to convert the value. Values such "CEILING" and "FLOOR" would return the equivalent RoundingMode instance. A value such as "NOT_SURE" would throw a conversion exception. 
+
+### Options for retrieving a value
+
+The entry interfaces contain multiple _get*_ methods:
+
+* ``getVal``: use it when you expect the entry to exist
+* ``getNonNullVal``: use it when you expect the value to exist and also for it to be non-null
+* ``getValOrDefault``: use it to retrieve an optional value. If the entry doesn't exist, the provided default value is returned.
+* ``getValOrNull``: use it when you don't know if the entry exists. A null value is returned when either the entry doesn't exist or the actual entry value is null. Because there's no differentiation between those two cases, this method is not used as often as other alternatives.
+
+When you want to optionally retrieve values, you may use a combination of ``DocEntry.isAssigned()`` and ``getVal()``. For example, the following code is a snippet of a transformer that takes a string and returns a lower-case version. If the string is not provided, the pipeline is not modified. If the value is null, null is returned:
+```java
+DocEntry<String> originalEntry = pipelineDoc.entryOfString("original");
+if (originalEntry.isAssigned()) {
+    String originalString = originalEntry.getVal();
+    String lowerString = (originalString != null) ? originalString.toLowerCase() : null;
+    pipelineDoc.entryOfString("lower").put(lowerString);
+}
+```
+
+### Putting Entry Values
+
+When you put an entry value:
+* if the entry didn't exist, a new entry is created and the value assigned
+* if the entry already exists, the previous value is replaced
+
+The following example sets an Integer value of 900 to the _releaseYear_ entry:
+```java
+document.entry("releaseYear").put(2016);
+```
+
+If you prefer compile safety to ensure the type you provide is actually the one you intended, you may use _entryOf_ with the specific type to store:
+```java
+Integer releaseYear= 2016;
+// possibly more code in between
+document.entryOfInteger("releaseYear").put(releaseYear);
+```
+This will prevent accidentally using another type, such as Float when _produced_ was assigned.
+
+The _putConverted_ method is used to automatically convert a value to the desired type, especially as String, which is very common in webMethods documents. 
+
+The following example stores _releaseYear_ as a String. Note that the conversion from Integer to String is performed automatically.
+```java
+Integer releaseYear= 2016;
+// possibly more code in between
+document.entryOfString("releaseYear").putConverted(releaseYear);
+```
+
+ 
