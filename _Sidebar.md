@@ -7,5 +7,7 @@
   * [Other Operations] (Other Document and Entry Operations)
   * [Nested Documents] (Nested Documents)
   * [How-To Cheat Sheet] (How-To Cheat Sheet)
-  * [Scattered Entries] (Scattered Entries)
+  * Advanced
+    * [Scattered Entries] (Scattered Entries)
+    * [Document Factories] (Document Factories)
 * [Installation] (Installation) 
