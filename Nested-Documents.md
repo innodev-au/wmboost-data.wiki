@@ -1,6 +1,6 @@
 webMethods supports nested documents. wmboost-data makes it easier to manipulate them compared to the alternative of using IData and other classes - using IDataCursors is particularly inconvenient.
 
-# Nested Document Example
+### Nested Document Example
 Let's assume we want to represent a simplified invoice. The invoice is linked to a client, which is a nested document.
 * id: A654
 * dateTime: 2017-02-12T05:00:00Z
