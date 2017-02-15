@@ -1,4 +1,4 @@
-This library was created out of the need of reusable code to minimise the effort to manipulate documents in Java services, especially getting input and setting output in the service.
+This library was created out of the need of reusable code to minimise the effort to manipulate documents in Java services, especially getting input and setting output.
 
 ## Benefits
 
