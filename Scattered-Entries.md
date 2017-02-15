@@ -13,7 +13,7 @@ However, some documents may contain more than one entry with the same key. Docum
 
 wmboost-data provides access to scattered entries.
 
-The following code retrieves the multiple _line_ entries as a single list:
+The following code retrieves the multiple _line_ entries as a list:
 ```java
 List<Document> lines = invoiceDoc.scatteredEntryOfDocument("line").getValues();
 assert lines.size() == 2
