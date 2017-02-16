@@ -12,4 +12,4 @@ Once you've become familiar with the basics, refer to the User Guide topics in t
 
 ## Library Stability
 
-The library is at a state where the functionality has been verified to work correctly and is stable enough to work in a production environment. However, until the release of version 1.0, some minor API changes may occur.
+The library is at a state where the functionality has been verified to work correctly and is stable enough to work in a production environment. However, until the release of version 1.0, some API changes may occur.
