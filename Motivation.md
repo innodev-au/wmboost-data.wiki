@@ -2,14 +2,10 @@ This library was created out of the need of reusable code to minimise the effort
 
 ## Benefits
 
-It provides an abstraction for Integration Server documents. Compared to coding directly with IData and IDataUtil, it:
-* Reduces boilerplate code. There's typically no need to deal with IDataCursor
-* Provides an easy-to-use and consistent abstraction
-* Supports predictable and extensible type conversion mechanisms. For instance, you may get a boolean value from a string in a more reliable way than IDataUtil.getBoolean, which returns _false_ even for invalid string representations such as _hello_.
+It provides an abstraction for Integration Server documents. Compared to coding directly with IData and IDataUtil, you get:
+* Less boilerplate code
+* An easy-to-use and consistent abstraction
+* predictable and extensible automatic type conversion for input and output
+* Uses collections as opposed to arrays
 * Allows setting expectations about values being retrieved. For instance, it makes it easy to say that you want to retrieve a mandatory parameter in your service implementation
-
-## Some Limitations of Out-of-the-box Classes
-
-* Nested documents
-* Collections
-* TO DO
+* No need to use IDataCursor instances directly. It avoids using try/finally to ensure cursors are destroyed, as this happens internally
