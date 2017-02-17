@@ -11,5 +11,5 @@
     * [Scattered Entries] (Scattered Entries)
     * [Document Factories] (Document Factories)
 * Setting Up
-  * [Distributions] (Distributions)
+  * [Distributions] (Distributions and Dependencies)
   * [Installation] (Installation) 
