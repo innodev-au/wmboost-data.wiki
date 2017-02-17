@@ -14,7 +14,9 @@ There are two ways you can install this library:
     * previous versions: copy it to `_pathToIntegrationServer_/packages/_MyPackage_/code/jars` folder, where _MyPackage_ is the name of your package.
   * Shared across packages. 
     * For a specific instance (webMethods 9.6 and higher),  copy the JAR to `_pathToIntegrationServer_/instances/_default_/lib/jars/custom` where _default_ is the name of your instance.
-    * Across all Integration Server instances, copy the JAR to `_pathToIntegrationServer_/lib/jars/custom`
+    * Across all Integration Server instances, copy the JAR to `_pathToIntegrationServer_/lib/jars`
+
+Refer to the webMethods Integration Server Administrator's Guide for more details.
 
 ## Using the Non-stand-alone JAR
 
