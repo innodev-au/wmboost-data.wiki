@@ -16,7 +16,7 @@ There are two ways you can install this library:
 
 If you need to use the non-stand-alone JAR as described in the [Distributions] (Distributions and Dependencies) section, the safest way is to:
 * include the JAR and your Spring JAR once per package
-* to avoid class loader conflicts, configure the package to give preference to the classes in your package. To accomplish this, change the package's manifest file to include the following line:
+* configure the package to give preference to the classes in your package in order to avoid class loader conflicts. To accomplish this, change the package's manifest file to include the following line:
 
 ``<value name='classloader'>package</value>``
 
