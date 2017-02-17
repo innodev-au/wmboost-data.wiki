@@ -3,7 +3,7 @@ The library has the following dependencies:
 * [Spring](https://projects.spring.io/spring-framework/)'s core module. Version 3.2.1 or higher is required
 * wm-isclient.jar, which is included with webMethods
 
-Type conversions in wmboost-data are performed internally by Spring.
+wmboost-data type conversions are internally performed by Spring.
 
 ### Distributions
 
