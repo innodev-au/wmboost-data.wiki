@@ -13,3 +13,6 @@
 * Setting Up
   * [Distributions] (Distributions and Dependencies)
   * [Installation] (Installation) 
+* Source Code
+  * [Building] (Building from Source Code)
+  * [Contributing] (Contributing)
