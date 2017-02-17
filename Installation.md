@@ -1,6 +1,8 @@
+## Using the Stand-alone JAR
+
 There are two ways you can install this library:
-* Add wmboost-data-version-standalone.jar once per Integration Server package
-* Share a single copy of wmboost-data-version-standalone.jar across Integration Server packages either for a single Integration Server instance or for the entire installation
+* Add _wmboost-data-version-standalone.jar_ once per Integration Server package.
+* Share a single copy of _wmboost-data-version-standalone.jar_ across Integration Server packages either for a single Integration Server instance or for the entire installation
 
 ### Steps
 
@@ -14,7 +16,7 @@ There are two ways you can install this library:
     * For a specific instance (webMethods 9.6 and higher),  copy the JAR to _pathToIntegrationServer_/instances/_default_/lib/jars/custom where _default_ is the name of your instance.
     * Across all Integration Server instances, copy the JAR to _pathToIntegrationServer_/lib/jars/custom
 
-### Using the Non-stand-alone JAR
+## Using the Non-stand-alone JAR
 
 If you need to use the non-stand-alone JAR as described in the [Distributions] (Distributions and Dependencies) section, the safest way is to:
 * include the JAR and your Spring JAR once per package
