@@ -10,11 +10,11 @@ There are two ways you can install this library:
 
 2. Copy the JAR to webMethods Integration Server
   * Per package:
-    * webMethods 9.6 and higher: copy it to _pathToIntegrationServer_/instances/_default_/packages/_MyPackage_/code/jars folder, where _MyPackage_ is the name of your package.
-    * previous versions: copy it to _pathToIntegrationServer_/packages/_MyPackage_/code/jars folder, where _MyPackage_ is the name of your package.
+    * webMethods 9.6 and higher: copy it to `_pathToIntegrationServer_/instances/_default_/packages/_MyPackage_/code/jars` folder, where _MyPackage_ is the name of your package.
+    * previous versions: copy it to `_pathToIntegrationServer_/packages/_MyPackage_/code/jars` folder, where _MyPackage_ is the name of your package.
   * Shared across packages. 
-    * For a specific instance (webMethods 9.6 and higher),  copy the JAR to _pathToIntegrationServer_/instances/_default_/lib/jars/custom where _default_ is the name of your instance.
-    * Across all Integration Server instances, copy the JAR to _pathToIntegrationServer_/lib/jars/custom
+    * For a specific instance (webMethods 9.6 and higher),  copy the JAR to `_pathToIntegrationServer_/instances/_default_/lib/jars/custom` where _default_ is the name of your instance.
+    * Across all Integration Server instances, copy the JAR to `_pathToIntegrationServer_/lib/jars/custom`
 
 ## Using the Non-stand-alone JAR
 
@@ -26,4 +26,4 @@ If you need to use the non-stand-alone JAR as described in the [Distributions] (
 
 Refer to the webMethods Integration Server Administrator's Guide for more details.
 
-> Note: It's possible to share the Spring version that comes with webMethods. For example, webMethods 9.12 includes Spring version 3.2.x. However, this is less recommended since the stand-alone JAR comes with version 4.x, which comes with automatic type conversions for Java types introduced in Java 8.
+> Note: It's possible to share the Spring version that comes with webMethods. For example, webMethods 9.12 includes Spring version 3.2.x. However, this is version is less recommended than 4.x, which comes in the stand-alone JAR. Version 4.x comes with automatic type conversions for Java types introduced in Java 8.
