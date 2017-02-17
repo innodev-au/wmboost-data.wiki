@@ -10,4 +10,6 @@
   * Advanced
     * [Scattered Entries] (Scattered Entries)
     * [Document Factories] (Document Factories)
-* [Installation] (Installation) 
+* Setting Up
+  * [Distributions] (Distributions)
+  * [Installation] (Installation) 
