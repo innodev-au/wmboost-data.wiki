@@ -26,6 +26,4 @@ If you need to use the non-stand-alone JAR as described in the [Distributions] (
 
 Refer to the webMethods Integration Server Administrator's Guide for more details.
 
-***
-
-Note: It's possible to share the Spring version that comes with webMethods. For example, webMethods 9.12 includes Spring version 3.2.x. However, this is less recommended since the stand-alone JAR comes with version 4.x, which comes with automatic type conversions for Java types introduced in Java 8.
+> Note: It's possible to share the Spring version that comes with webMethods. For example, webMethods 9.12 includes Spring version 3.2.x. However, this is less recommended since the stand-alone JAR comes with version 4.x, which comes with automatic type conversions for Java types introduced in Java 8.
