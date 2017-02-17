@@ -1,19 +1,27 @@
 There are two ways you can install this library:
-* Add the JAR once per Integration Server package
-* Share a single copy of the JAR across Integration Server packages either for a single Integration Server instance or for the entire installation
+* Add wmboost-data-version-standalone.jar once per Integration Server package
+* Share a single copy of wmboost-data-version-standalone.jar across Integration Server packages either for a single Integration Server instance or for the entire installation
 
-## General steps:
+### Steps
 
-1. Grab the JAR distribution
+1. Grab the wmboost-data-version-standalone.jar distribution
 
 2. Copy the JAR to webMethods Integration Server
   * Per package: copy it to _pathToPackage_/code/jars folder
   * Shared across packages. 
-    * For a specific instance,  copy the JAR to _pathToIntegrationServer_/instances/_default_/lib/jars/custom where _default_ is the name of your instance.
+    * For a specific instance (webMethods 9.6 and higher),  copy the JAR to _pathToIntegrationServer_/instances/_default_/lib/jars/custom where _default_ is the name of your instance.
     * Across all Integration Server instances, copy the JAR to _pathToIntegrationServer_/lib/jars/custom
 
-3. Make sure the Spring dependency is present
-  * Since the library depends on [Spring](https://projects.spring.io/spring-framework/)'s core module, the corresponding JAR needs to be present. Version 3.2.1 or higher is required
-  * For webMethods versions like 9.12, Spring is already included
-  * For other versions, you may need to download a compatible version of the core module of . You may download it from a repository such as [this one] (https://mvnrepository.com/artifact/org.springframework/spring-core)
-  
+### Using the Non-stand-alone JAR
+
+If you need to use the non-stand-alone JAR as described in the [Distributions] (Distributions and Dependencies) section, the safest way is to:
+* include the JAR and your Spring JAR once per package
+* to avoid class loader conflicts, configure the package to give preference to the classes in your package. To accomplish this, change the package's manifest file to include the following line:
+
+``<value name='classloader'>package</value>``
+
+Refer to the webMethods Integration Server Administrator's Guide for more details.
+
+***
+
+Note: It's possible to share the Spring version that comes with webMethods. For example, webMethods 9.12 includes Spring version 3.2.x. However, this is less recommended since the stand-alone JAR comes with version 4.x, which comes with automatic type conversions for Java types introduced in Java 8.
