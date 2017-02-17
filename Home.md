@@ -12,6 +12,6 @@ Supports webMethods versions that run on Java 6 or higher.
 
 ## Disclaimer
 
-The releases of this library are suitable for use in a production environment. Although considerable effort has been put in by Innodevto ensure the library has no defects, it comes _as is_, with no warranties. Refer to the license for more information.
+The releases of this library are suitable for use in a production environment. Although considerable effort has been put in by Innodev to ensure the quality of this library, it comes _as is_, with no warranties. Refer to the license for more information.
 
 This library **is not** endorsed or supported by Software AG, the company behind webMethods.
