@@ -7,7 +7,9 @@ There are two ways you can install this library:
 1. Grab the wmboost-data-version-standalone.jar distribution
 
 2. Copy the JAR to webMethods Integration Server
-  * Per package: copy it to _pathToPackage_/code/jars folder
+  * Per package:
+    * webMethods 9.6 and higher: copy it to _pathToIntegrationServer_/instances/_default_/packages/_MyPackage_/code/jars folder, where _MyPackage_ is the name of your package.
+    * previous versions: copy it to _pathToIntegrationServer_/packages/_MyPackage_/code/jars folder, where _MyPackage_ is the name of your package.
   * Shared across packages. 
     * For a specific instance (webMethods 9.6 and higher),  copy the JAR to _pathToIntegrationServer_/instances/_default_/lib/jars/custom where _default_ is the name of your instance.
     * Across all Integration Server instances, copy the JAR to _pathToIntegrationServer_/lib/jars/custom
