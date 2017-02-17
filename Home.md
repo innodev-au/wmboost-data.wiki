@@ -9,7 +9,3 @@ Supports webMethods versions that run on Java 6 or higher.
 Refer to the [Quick Start] (Quick Start) section.
 
 Once you've become familiar with the basics, refer to the User Guide topics in this Wiki.
-
-## Library Stability
-
-The library is at a state where the functionality has been verified to work correctly and is stable enough to work in a production environment. However, until the release of version 1.0, some API changes may occur.
