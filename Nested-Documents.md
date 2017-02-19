@@ -33,8 +33,8 @@ The most important line is the last one. Notice how we can put a nested _client_
 If we wanted to get an attribute from the nested document in another service, we could do this:
 ```java
 Document pipeDoc = Documents.wrap(pipeline);
-Document invoiceDoc = pipelineDoc.entryOfDocument("invoice").getVal(); 
-Document clientDoc = invoiceDoc.entryOfDocument("client").getVal();
+Document invoiceDoc = pipelineDoc.entryOfDocument("invoice").getNonNullVal(); 
+Document clientDoc = invoiceDoc.entryOfDocument("client").getNonNullVal();
 String businessName = clientDoc.entryOfString("businessName").getVal();
 // do something with the business name
 ```
