@@ -6,7 +6,7 @@ It follows Maven conventions.
 
 The project may be built with Maven.
 
-All referenced dependencies are available in public Maven repositories. The only exception is the **wm-isclient.jar** file. To us it: 
+All referenced dependencies are available in public Maven repositories. The only exception is the **wm-isclient.jar** file. To use it: 
 
-* Grab the wm-isclient.jar from your webMethods installation. It's normally under the common/lib at the base of your 
+* Grab the `wm-isclient.jar` file from your webMethods installation. It's normally under the `common/lib` at the base of your 
 * Copy it into `lib/internalRepoOnly` folder in your project.
