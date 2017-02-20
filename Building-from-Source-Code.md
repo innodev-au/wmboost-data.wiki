@@ -1,6 +1,4 @@
-### Building
-
-The project may be built with Maven.
+The project may be built with [Maven](http://maven.apache.org/).
 
 All referenced dependencies are available in public Maven repositories. The only exception is the **wm-isclient.jar** file. To use it: 
 
