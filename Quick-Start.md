@@ -7,7 +7,7 @@ Download the `wmboost-data-x-standalone` JAR from the [releases section] (https:
 For this example, create a new Integration Server package named _Example1_.
 
 Copy the downloaded JAR into the code/jars folder inside your IS package on the server. For instance, for package _Example1_ and assuming a base installation path of C:\SoftwareAG\IntegrationServer, then use:
-* for webMethods 9.6 or higher: C:\SoftwareAG\IntegrationServer\instances\default\packages\Example1, where _default_ is the name of your Integration Server instance
+* for webMethods 9.6 or higher: C:\SoftwareAG\IntegrationServer\instances\_default_\packages\Example1, where _default_ is the name of your Integration Server instance
 * for previous versions: C:\SoftwareAG\IntegrationServer\packages\Example1
 
 > Refer to the Integration Server Administration Guide for more information about using custom JARs.
