@@ -1,6 +1,6 @@
 ## Getting the Library
 
-Download the wmboost-data-standalone JAR from the releases section.
+Download the `wmboost-data-x-standalone` JAR from the [releases section] (https://github.com/innodev-au/wmboost-data/releases/), where ex is the version number.
 
 ## Installing the Library in the Server
 
