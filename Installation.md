@@ -10,9 +10,9 @@ There are two ways you can install this library:
 
 ### Steps
 
-1. Grab the `wmboost-data-x-standalone.jar` release file, where _x_ is the latest version number. It's also recommended to download the sources and JavaDoc JARs in order to allow the development within your IDE easier.
+1. Grab the `wmboost-data-x-standalone.jar` release file, where _x_ is the latest version number. It's also recommended to download the _sources_ and _javadoc_ JARs so you can access them from the IDE.
 
-2. Copy the JARs to webMethods Integration Server
+2. Copy the JAR(s) to webMethods Integration Server
   * Per package:
     * webMethods 9.6 and higher: copy it to `_pathToIntegrationServer_/instances/_default_/packages/_MyPackage_/code/jars` folder, where _MyPackage_ is the name of your package.
     * previous versions: copy it to `_pathToIntegrationServer_/packages/_MyPackage_/code/jars` folder, where _MyPackage_ is the name of your package.
