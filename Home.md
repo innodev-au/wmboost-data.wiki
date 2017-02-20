@@ -8,7 +8,9 @@ Once you've become familiar with the basics, refer to the User Guide topics in t
 
 ## Supported webMethods Versions
 
-Supports webMethods versions that run on Java 6 or higher.
+Supports webMethods versions that run on Java 6 or higher. 
+
+This means that webMethods version 8.2 and higher are supported. Some older webMethods versions may also support that Java version.
 
 ## Disclaimer
 
