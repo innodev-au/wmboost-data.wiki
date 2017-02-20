@@ -10,7 +10,7 @@ Copy it into the code/jars folder inside your IS package on the server. For inst
 * for webMethods 9.6 or higher: C:\SoftwareAG\IntegrationServer\instances\default\packages\Example1, where _default_ is the name of your Integration Server instance
 * for previous versions: C:\SoftwareAG\IntegrationServer\packages\Example1
 
-Refer to the Integration Server Administration Guide for more information about using custom JARs.
+> Refer to the Integration Server Administration Guide for more information about using custom JARs.
 
 ## Implementing a Java Service with the Library
 
@@ -37,4 +37,4 @@ and add the appropriate source code imports.
 
 Switch to the Input/Output tab and add _num1_ and _num2_ as two input strings and _max_ as an output string.
 
-After saving the changes, you're ready to run the service and test it.
+After saving the changes, you're ready to run the service to try it in action.
