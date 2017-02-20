@@ -1,7 +1,3 @@
-### Project Structure
-
-It follows Maven conventions.
-
 ### Building
 
 The project may be built with Maven.
@@ -10,3 +6,5 @@ All referenced dependencies are available in public Maven repositories. The only
 
 * Grab the `wm-isclient.jar` file from your webMethods installation. It's normally under the `common/lib` folder at the base of your webMethods installation
 * Copy it into the `lib/internalRepoOnly` folder in your project.
+
+To build, run the following Maven goals: ``clean package``
