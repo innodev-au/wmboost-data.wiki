@@ -10,7 +10,7 @@ There are two ways you can install this library:
 
 ### Steps
 
-1. Grab the `wmboost-data-x-standalone.jar` distribution, where _x_ is the latest version number
+1. Grab the `wmboost-data-x-standalone.jar` release file, where _x_ is the latest version number
 
 2. Copy the JAR to webMethods Integration Server
   * Per package:
