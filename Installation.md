@@ -1,12 +1,16 @@
+## Where to Find the Distributions
+
+Go to the [releases section] (https://github.com/innodev-au/wmboost-data/releases/).
+
 ## Using the Stand-alone JAR
 
 There are two ways you can install this library:
-* Add _wmboost-data-version-standalone.jar_ once per Integration Server package.
-* Share a single copy of _wmboost-data-version-standalone.jar_ across Integration Server packages either for a single Integration Server instance or for the entire installation
+* Add `wmboost-data-version-standalone.jar` once per Integration Server package.
+* Share a single copy of `wmboost-data-version-standalone.jar` across Integration Server packages either for a single Integration Server instance or for the entire installation
 
 ### Steps
 
-1. Grab the wmboost-data-version-standalone.jar distribution
+1. Grab the `wmboost-data-version-standalone.jar` distribution
 
 2. Copy the JAR to webMethods Integration Server
   * Per package:
