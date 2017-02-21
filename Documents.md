@@ -23,6 +23,8 @@ public static final void addNumToList(IData pipeline) throws ServiceException {
 
 You may also create a new document like this:
 ```java
+import au.com.innodev.wmboost.data.preset.Documents;
+...
 Document doc1 = Documents.create();
 // do something with the document
 ```
