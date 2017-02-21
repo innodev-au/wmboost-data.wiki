@@ -134,3 +134,4 @@ This implementation returns nothing when the list is not provided (which may be 
 
 We could've simplified the code if had used Java 8 features but since the library is compatible with older Java versions, we show examples that also work in those versions.
 
+> _Caution:_ Don't confuse collection entries with _multi-entries_. Refer to [Multi-Entries] section for more details.
