@@ -15,6 +15,6 @@ wmboost-data provides access to **scattered entries**, such as _line_ in the exa
 
 The following code retrieves the scattered _line_ entry as a list:
 ```java
-List<Document> lines = invoiceDoc.scatteredEntryOfDocument("line").getValues();
+List<Document> lines = invoiceDoc.scatteredEntryOfDocuments("line").getValues();
 assert lines.size() == 2
 ```
