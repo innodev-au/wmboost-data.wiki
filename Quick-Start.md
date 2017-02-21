@@ -33,7 +33,7 @@ public static final void addNumToList(IData pipeline) throws ServiceException {
 }
 ```
 
-and add the appropriate source code imports:
+and add the appropriate source code imports at the top of the Java file:
 ```java
 import au.com.innodev.wmboost.data.preset.Documents;
 ```
