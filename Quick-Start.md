@@ -33,7 +33,10 @@ public static final void addNumToList(IData pipeline) throws ServiceException {
 }
 ```
 
-and add the appropriate source code imports.
+and add the appropriate source code imports:
+```java
+import au.com.innodev.wmboost.data.preset.Documents;
+```
 
 Switch to the Input/Output tab and add _num1_ and _num2_ as two input strings and _max_ as an output string.
 
