@@ -28,7 +28,7 @@ invoice.entryOfDocument("client").put(client);
 
 The most important line is the last one. Notice how we can put a nested _client_ document inside the _invoice_ document.
 
-> Note: as of version 1.0, one may also call `invoice.entry("client").put(client)`. Still, `entryOfDocument`is preferred due to its compile safety.
+> Note: as of version 1.0, one may also call `invoice.entry("client").put(client)`. Still, `entryOfDocument`is recommended due to compilation safety.
 
 ### Getting a Nested Document
 
