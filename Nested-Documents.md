@@ -26,9 +26,9 @@ invoice.entryOfBigDecimal("totalAmount").putConverted("340.00");
 invoice.entryOfDocument("client").put(client);
 ```
 
-> Note: as of version 1.0, one may also call `invoice.entry("client").put(client)`. Still, `entryOfDocument`is preferred due to its compile safety.
-
 The most important line is the last one. Notice how we can put a nested _client_ document inside the _invoice_ document.
+
+> Note: as of version 1.0, one may also call `invoice.entry("client").put(client)`. Still, `entryOfDocument`is preferred due to its compile safety.
 
 ### Getting a Nested Document
 
