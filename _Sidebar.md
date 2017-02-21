@@ -8,7 +8,7 @@
   * [Nested Documents] (Nested Documents)
   * [How-To Cheat Sheet] (How-To Cheat Sheet)
   * Advanced
-    * [Scattered Entries] (Scattered Entries)
+    * [Multi-Entries] (Multi-Entries)
     * [Document Factories] (Document Factories)
 * Setting Up
   * [Distributions] (Distributions and Dependencies)
