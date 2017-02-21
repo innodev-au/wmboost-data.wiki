@@ -15,6 +15,8 @@ Data in _Document_ instances are internally backed by com.wm.data.IData instance
 
 In order to get a _Document_ instance you may wrap an existing _IData_ instance. You would do that typically when implementing a custom Integration Server Java service, as in:
 ```java
+import au.com.innodev.wmboost.data.preset.Documents;
+// ...
 public static final void addNumToList(IData pipeline) throws ServiceException {
     Document pipeDoc = Documents.wrap(pipeline);
     // do something with the document
@@ -23,8 +25,6 @@ public static final void addNumToList(IData pipeline) throws ServiceException {
 
 You may also create a new document like this:
 ```java
-import au.com.innodev.wmboost.data.preset.Documents;
-...
 Document doc1 = Documents.create();
 // do something with the document
 ```
