@@ -23,7 +23,7 @@ The following _entry*_ methods are available:
   * ``entryOfBooleans``: for a boolean collection
   * ``entryOfDocuments``:  for a _Document_ collection
   * some other convenience methods
-  * ``entryOfCollection``: similar to _entry_, as it allows you to specify a type
+  * ``entryOfCollection``: similar to _entry_. An overloaded version allows you to specify the class of collection members.
 
 The ``entry`` and ``entryOfCollection`` methods allow specifying a class for which a convenience class is not provided. The following types are supported:
 * Enums
