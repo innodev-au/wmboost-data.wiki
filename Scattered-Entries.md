@@ -11,9 +11,9 @@ However, some documents may contain more than one entry with the same key. Docum
   * product_id: UY5
   * amount: 200.00
 
-wmboost-data provides access to scattered entries.
+wmboost-data provides access to **scattered entries**, such as _line_ in the example.
 
-The following code retrieves the multiple _line_ entries as a list:
+The following code retrieves the scattered _line_ entry as a list:
 ```java
 List<Document> lines = invoiceDoc.scatteredEntryOfDocument("line").getValues();
 assert lines.size() == 2
