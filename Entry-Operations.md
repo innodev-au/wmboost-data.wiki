@@ -33,7 +33,7 @@ The ``entry`` and ``entryOfCollection`` methods allow specifying a class for whi
 The following example retrieves the value of an enum:
 ```java
 import java.math.RoundingMode;
-...
+// ...
 RoundingMode mode = document.entry("roundingMode", RoundingMode.class).getNonNullVal();
 ```
 
