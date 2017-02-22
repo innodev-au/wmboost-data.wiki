@@ -28,7 +28,7 @@ The following _entry*_ methods are available:
 The ``entry`` and ``entryOfCollection`` methods allow specifying a class for which a convenience class is not provided. The following types are supported:
 * Enums
 * Other classes, such as BigInteger, AtomicLong and File
-* For any other class, including domain classes such as Product or Customer, you may retrieve the value with the cast done automatically for you. However, no conversion is performed. If you need to support other types, you may change the  default conversion service. Refer to the advanced section in this documentation for more details.
+* For any other class, including domain classes such as Product or Customer, you may retrieve the value with the cast done automatically for you. However, no conversion is performed. If you need to support other types, you may change the  default conversion service. Refer to the advanced section, [Document Factories](Document Factories) for more details.
 
 The following example retrieves the value of an enum:
 ```java
