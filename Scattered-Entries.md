@@ -15,26 +15,26 @@ The document contains 3 entries: _name_, _birthYear_ and _novelPrizeYears_.
 
 _novelPrizeYears_ contains a collection with 2 elements. It's still considered a unit entry because they key is associated to a single entry and the value in that entry is a collection.
 
+We could retrieve _novelPrizeYears_ with code like this:
+```java
+List<Integer> years = document.entryOfIntegers("novelPrizeYears");
+```
+
 ### Scattered Entries
 
 There certain types of documents  that may contain more than one entry for a given key. Documents that result from parsing XML content with lists are one example.
 
 In this library, a **scattered entry** has a value stored in multiple entries. All entries share the same key.
 
-For example, an invoice document may look like this:
-* id: A654
-* date: 2017-02-12
-* totalAmount: 340.00
-* line
-  * product_id: UY5
-  * amount: 140.00
-* line
-  * product_id: UY6
-  * amount: 200.00
+Let's consider the following document:
+* name: Marie Curie
+* birthYear: 1867
+* novelPrizeYear: 1903
+* novelPrizeYear: 1911
 
-In the example, _line_ is considered a scattered entry. The following code retrieves the scattered _line_ entry as a list:
+Note that in this case the _novelPrizeYear_ is a scattered entry. The following code retrieves the scattered entry value as a list:
 ```java
-List<Document> lines = invoiceDoc.scatteredEntryOfDocuments("line").getValues();
-assert lines.size() == 2
+List<Integer> years = document.scatteredEntryOfIntegers("novelPrizeYear");
 ```
-> It would be possible to call `invoiceDoc.entryOfDocument("line").getVal()`, which would've returned only the first line. Treating line as a unit document instead of a scattered document in cases like this one would've been incorrect. In most  other cases, unit entries are the norm.
+
+> It would be possible to call `document.entryOfIntegers("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating line as a unit document instead of a scattered document in cases like this one would've been incorrect; in most other cases, unit entries are the norm.
