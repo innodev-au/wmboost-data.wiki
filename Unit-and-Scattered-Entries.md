@@ -2,7 +2,7 @@
 
 The common way to treat each document entry as a unit, with _up to one entry_ associated to a given key. This is similar to how you'd store entries in a Java Map. All entries we've presented so far have this characteristic.
 
-In this library, we refer to them as **unit entries** or, more precisely, **unit entry references**. There are two types unit entries: ItemEntry (for single items) and CollectionEntry (for a collection of elements). 
+In this library, we refer to them as **unit entries** or, more precisely, **unit entry references**. There are two types unit entries: ItemEntry (where the value is a single item) and CollectionEntry (where the value is a collection of elements). 
 
 Consider the following example that shows information about M. Curie, a scientist that received the Nobel prize twice:
 * name: Marie Curie
