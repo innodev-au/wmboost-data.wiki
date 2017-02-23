@@ -33,7 +33,7 @@ Let's consider the following document:
 * novelPrizeYear: 1903
 * novelPrizeYear: 1911
 
-Note that in this case the _novelPrizeYear_ is a scattered entry. The following code retrieves the scattered entry value as a list:
+Note that in this case the _novelPrizeYear_ is a scattered entry. The following code retrieves its value as a list:
 ```java
 List<Integer> years = document.scatteredEntryOfIntegers("novelPrizeYear").getValOrEmpty();
 ```
