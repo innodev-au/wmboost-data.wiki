@@ -48,7 +48,7 @@ The entry interfaces contain multiple _get*_ methods:
 * ``getVal``: use it when you expect the entry to exist
 * ``getNonNullVal``: use it when you expect the value to exist and also for it to be non-null
 * ``getValOrDefault``: use it to retrieve an optional value. If the entry doesn't exist, the provided default value is returned.
-* ``getValOrNull``: use it when you don't know if the entry exists. A null value is returned when either the entry doesn't exist or the actual entry value is null. Because there's no differentiation between those two cases, this method is not used as often as other alternatives. A better combination is normally `isAssigned` and `getVal`
+* ``getValOrNull``: use it when you don't know if the entry exists. A null value is returned when either the entry doesn't exist or the actual entry value is null. Because there's no differentiation between those two cases, this method is not used as often as other alternatives. Typically, it's better to use a combination of `isAssigned` and `getVal`.
 
 | Method        | Entry Exists  | Entry Doesn't Exist | Entry Contains _null_ | 
 | ------------- |:--------------|:------------------ |:----------------------|
