@@ -27,14 +27,14 @@ client.entry("email").put("acme@example.org");
 The most important part is the use of `entryOfDocument` and `putNew`. This allows us to put and create a nested document in one go.
 
 An alternative would've been to create the Invoice first:
-``
+```java
 Document invoice = Documents.create();
 // Set invoice values
 
 // Init all invoice entries but client
 
 invoice.entryOfDocument("client").put(client);
-``
+```
 
 > Note: as of version 1.0, one may also call `invoice.entry("client").put(client)`. Still, `entryOfDocument`is recommended due to compilation safety.
 
