@@ -13,7 +13,7 @@ Consider the following example that shows information about M. Curie, a scientis
 
 The document contains 3 entries: _name_, _birthYear_ and _novelPrizeYears_.
 
-_novelPrizeYears_ contains a collection with 2 elements. It's still considered a unit entry because they key is associated to a single entry and the value in that entry is a collection.
+_novelPrizeYears_ contains a collection with 2 elements. It's still considered a unit entry because the key is associated to a single entry and the value in that entry is a collection.
 
 We could retrieve _novelPrizeYears_ with code like this:
 ```java
