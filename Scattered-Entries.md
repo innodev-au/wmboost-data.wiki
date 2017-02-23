@@ -37,4 +37,4 @@ Note that in this case the _novelPrizeYear_ is a scattered entry. The following 
 List<Integer> years = document.scatteredEntryOfIntegers("novelPrizeYear");
 ```
 
-> It would be possible to call `document.entryOfIntegers("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating line as a unit document instead of a scattered document in cases like this one would've been incorrect; in most other cases, unit entries are the norm.
+> It would've been possible to call `document.entryOfIntegers("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating line as a unit document instead of a scattered document in cases like this one is incorrect. Nevertheless, unit entries are appropriate for most other cases.
