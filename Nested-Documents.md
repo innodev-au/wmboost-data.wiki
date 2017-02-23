@@ -29,9 +29,9 @@ The most important part is the use of `entryOfDocument` and `putNew`. This allow
 An alternative would've been to create the client first and link it to the invoice at the end:
 ```java
 Document client = Documents.create();
-// Set invoice values
+// Set client values
 
-// Init all invoice entries but client
+// Init all invoice values but client
 
 invoice.entryOfDocument("client").put(client);
 ```
