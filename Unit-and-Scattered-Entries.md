@@ -17,7 +17,7 @@ _novelPrizeYears_ contains a collection with 2 elements. It's still considered a
 
 We could retrieve _novelPrizeYears_ with code like this:
 ```java
-List<Integer> years = document.entryOfIntegers("novelPrizeYears");
+List<Integer> years = document.entryOfIntegers("novelPrizeYears").getVal();
 ```
 > Note: _get_ and _put_ methods in webMethods' `IDataUtil `class treat entries as unit entries. 
 
