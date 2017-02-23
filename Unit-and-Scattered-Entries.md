@@ -19,7 +19,7 @@ We could retrieve _novelPrizeYears_ with code like this:
 ```java
 List<Integer> years = document.entryOfIntegers("novelPrizeYears");
 ```
-> Note: _get_ and _put_ methods in webMethods' IDataUtil class treat entries as unit entries. 
+> Note: _get_ and _put_ methods in webMethods' `IDataUtil `class treat entries as unit entries. 
 
 ### Scattered Entries
 
