@@ -18,3 +18,4 @@ The following code retrieves the scattered _line_ entry as a list:
 List<Document> lines = invoiceDoc.scatteredEntryOfDocuments("line").getValues();
 assert lines.size() == 2
 ```
+> It would be possible to call `invoiceDoc.entryOfDocument("line").getVal()`, which would've returned only the first line. Treating line as a unit document instead of a scattered document in cases like this one would've been incorrect. In most  other cases, unit entries are the norm.
