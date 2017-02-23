@@ -14,19 +14,27 @@ Let's assume we want to represent a simplified invoice. The invoice is linked to
 
 Let's populate the document in code
 ```java
-Document client = Documents.create();
-client.entry("id").put("AC880");
-client.entry("businessName").put("ACME");
-client.entry("email").put("acme@example.org");
-
 Document invoice = Documents.create();
 invoice.entry("id").put("A654");
 invoice.entry("date").put("2017-02-12");
 invoice.entryOfBigDecimal("totalAmount").putConverted("340.00");
-invoice.entryOfDocument("client").put(client);
-```
 
-The most important line is the last one. Notice how we can put a nested _client_ document inside the _invoice_ document.
+Document client = invoice.entryOfDocument("client").putNew();
+client.entry("id").put("AC880");
+client.entry("businessName").put("ACME");
+client.entry("email").put("acme@example.org");
+```
+The most important part is the use of `entryOfDocument` and `putNew`. This allows us to put and create a nested document in one go.
+
+An alternative would've been to create the Invoice first:
+``
+Document invoice = Documents.create();
+// Set invoice values
+
+// Init all invoice entries but client
+
+invoice.entryOfDocument("client").put(client);
+``
 
 > Note: as of version 1.0, one may also call `invoice.entry("client").put(client)`. Still, `entryOfDocument`is recommended due to compilation safety.
 
