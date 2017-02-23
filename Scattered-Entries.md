@@ -1,6 +1,27 @@
-Contents of most webMethods documents may be treated in a way similar to a Java Map, i.e., assuming there's only one entry associated to a given key (even if the entry value was a collection). 
+### Unit Entries
 
-However, some documents may contain more than one entry with the same key. Documents that result from parsing XML content with lists are one example. For example, an invoice document may look like this:
+The common way to treat each document entry as a unit, with _up to one entry_ associated to a given key. This is similar to how you'd store entries in a Java Map. All entries we've presented so far have this characteristic.
+
+In this library, we refer to them as **unit entries** or, more precisely, **unit entry references**. There are two types unit entries: ItemEntry (for single items) and CollectionEntry (for a collection of elements). 
+
+Consider the following example that shows information about M. Curie, a scientist that received the Nobel prize twice:
+* name: Marie Curie
+* birthYear: 1867
+* novelPrizeYears:
+  - 1903
+  - 1911
+
+The document contains 3 entries: _name_, _birthYear_ and _novelPrizeYears_.
+
+_novelPrizeYears_ contains a collection with 2 elements. It's still considered a unit entry because they key is associated to a single entry and the value in that entry is a collection.
+
+### Scattered Entries
+
+There certain types of documents  that may contain more than one entry for a given key. Documents that result from parsing XML content with lists are one example.
+
+In this library, a **scattered entry** has a value stored in multiple entries. All entries share the same key.
+
+For example, an invoice document may look like this:
 * id: A654
 * date: 2017-02-12
 * totalAmount: 340.00
@@ -8,12 +29,10 @@ However, some documents may contain more than one entry with the same key. Docum
   * product_id: UY5
   * amount: 140.00
 * line
-  * product_id: UY5
+  * product_id: UY6
   * amount: 200.00
 
-wmboost-data provides access to **scattered entries**, such as _line_ in the example.
-
-The following code retrieves the scattered _line_ entry as a list:
+In the example, _line_ is considered a scattered entry. The following code retrieves the scattered _line_ entry as a list:
 ```java
 List<Document> lines = invoiceDoc.scatteredEntryOfDocuments("line").getValues();
 assert lines.size() == 2
