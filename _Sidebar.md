@@ -3,7 +3,9 @@
 * User Guide
   * [Motivation] (Motivation)
   * [Documents] (Documents)
-  * [Entry Operations] (Entry Operations)
+  * [Getting Entries] (Getting Entry Values)
+  * [Setting Entries] (Setting Entry Values)
+  * [Collection Entries] (Collection Entries)
   * [Other Operations] (Other Document and Entry Operations)
   * [Nested Documents] (Nested Documents)
   * Advanced
