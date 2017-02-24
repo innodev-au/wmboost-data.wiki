@@ -25,7 +25,7 @@ public static final void getMaxNum(IData pipeline) throws ServiceException {
 
 }
 ```
-Through the `isAssigned` check we support this behaviour: if the list is not provided, nothing is returned. This is typically a good approach for the implementation of transformer services.
+Through the `isAssigned` check we support this behaviour: if the list is not provided, nothing is returned. This is typically a good approach for the implementation of _transformer services_.
 
 Notice that we can simply call ``listEntry.getValOrEmpty`` and directly iterate over the list. With the `NullValHandling.RETURN_DEFAULT`option, we get an empty list if the entry value is null.
 
