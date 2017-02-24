@@ -54,7 +54,10 @@ The entry interfaces contain multiple _get*_ methods:
 | ------------- |:--------------|:------------------ |:----------------------|
 | getVal        | entry value   | exception thrown   | _null_ returned        |
 | getNonNullVal | entry value   | exception thrown   | exception thrown       |
-| getValOrNull  | entry value   | `null` returned   | _null_ returned         |
+| getValOrNull  | entry value   | `null` returned   | depends on _nullValHandling_ arg. |
+| getValOrDefault  | entry value   | `null` returned   | depends on _nullValHandling_ arg. |
+
+The _nullValHandling_ argument allows you to specify the behaviour when a null value is found. Options are: throwing an exception, returning null or returning the default value.
 
 ### Combining isAssigned and getVal
 
