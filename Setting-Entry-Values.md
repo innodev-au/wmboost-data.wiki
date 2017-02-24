@@ -30,7 +30,7 @@ The _putConverted_ method is used to automatically convert a value to the desire
 
 The following example stores _releaseYear_ as a String. Note that the conversion from Integer to String is performed automatically.
 ```java
-Integer releaseYear= 2016;
+Integer releaseYear = 2016;
 // possibly more code in between
 document.entryOfString("releaseYear").putConverted(releaseYear);
 ```
