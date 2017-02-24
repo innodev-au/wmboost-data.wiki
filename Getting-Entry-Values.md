@@ -1,4 +1,3 @@
-# Retrieving Entry Values
 Entries are associated to a type, such as String, Boolean or List<String>. An important feature is the automatic type conversion while retrieving an entry's value. This example retrieves the value of _active_ as a boolean:
 ```java
 boolean isActive = document.entryOfBoolean("active").getNonNullVal();
