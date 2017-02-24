@@ -1,0 +1,36 @@
+Entries have methods to set the value.
+
+When you put an entry value:
+* if the entry didn't exist, a new entry is created and the value assigned
+* if the entry already exists, the previous value is replaced
+
+There are two methods:
+* ``put``: puts the provided value as is
+* ``putConverted``: converts the provided value and puts the converted value
+
+### put
+Similarly, to get an entry, you first invoke an _entry*_ method and then invoke a put* method.
+
+The following example sets an Integer value of 900 to the _releaseYear_ entry:
+```java
+document.entry("releaseYear").put(2016);
+```
+
+If you prefer compile safety to ensure the type you provide is indeed the one you intended, you may use _entryOf_ with the specific type to store:
+```java
+Integer releaseYear= 2016;
+// possibly more code in between
+document.entryOfInteger("releaseYear").put(releaseYear);
+```
+This will prevent accidentally using another type, such as Float when _releaseYear_ was assigned.
+
+### putConverted
+
+The _putConverted_ method is used to automatically convert a value to the desired type, especially as String, which is very common in webMethods documents. 
+
+The following example stores _releaseYear_ as a String. Note that the conversion from Integer to String is performed automatically.
+```java
+Integer releaseYear= 2016;
+// possibly more code in between
+document.entryOfString("releaseYear").putConverted(releaseYear);
+```
