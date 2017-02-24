@@ -3,6 +3,7 @@ When an entry contains a collection as a value, you may use the ``entryOfCollect
 The following example is the implementation of an Integration Server transformer. It takes an optional list of BigDecimal and returns the highest value:
 ```java
 public static final void getMaxNum(IData pipeline) throws ServiceException {
+    Document pipeDoc = Documents.wrap(pipeline);
     CollectionEntry<BigDecimal> listEntry = pipeDoc.entryOfBigDecimals("list");
 
     if (listEntry.isAssigned()) {
