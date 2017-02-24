@@ -49,12 +49,12 @@ The entry interfaces contain multiple _get*_ methods:
 * ``getValOrDefault``: use it to retrieve an optional value. If the entry doesn't exist, the provided default value is returned.
 * ``getValOrNull``: use it when you don't know if the entry exists. A null value is returned when either the entry doesn't exist or the actual entry value is null. Because there's no differentiation between those two cases, this method is not used as often as other alternatives. Typically, it's better to use a combination of `isAssigned` and `getVal`.
 
-| Method             | Entry Doesn't Exist          | Entry Contains Null Value      |  Entry Contains Non-Null Value  |
-| -------------------|:-----------------------------|:---------------------------------|:-------------- |
-| **getVal**         | exception thrown             | _null_ returned                  | entry value   |
-| **getNonNullVal**  | exception thrown             | exception thrown                 | entry value   |
-| **getValOrNull**   | _null_ returned              | depends on _nullValHandling_ arg.| entry value   |
-| **getValOrDefault**| default value returned    | depends on _nullValHandling_ arg.| entry value   |
+| Method             | Entry Doesn't Exist   | Entry Contains Null Value        |  Entry Contains Non-Null Value|
+| -------------------|:----------------------|:---------------------------------|:-------------- |
+| **getVal**         | exception thrown      | _null_ returned                  | entry value   |
+| **getNonNullVal**  | exception thrown      | exception thrown                 | entry value   |
+| **getValOrNull**   | _null_ returned       | depends on _nullValHandling_ arg.| entry value   |
+| **getValOrDefault**| default value returned| depends on _nullValHandling_ arg.| entry value   |
 
 The _nullValHandling_ argument allows you to specify the behaviour when a null value is found. Options are: throwing an exception, returning null or returning the default value. For `getValOrNull`, _null_ is the default value.
 
