@@ -35,7 +35,7 @@ Let's consider the following document:
 
 Note that in this case the _novelPrizeYear_ is a scattered entry. The following code retrieves its value as a list:
 ```java
-List<Integer> years = document.scatteredEntryOfIntegers("novelPrizeYear").getValOrEmpty();
+List<Integer> years = document.scatteredOfIntegers("novelPrizeYear").getValOrEmpty();
 ```
 
 > It would've been possible to call `document.entryOfIntegers("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating line as a unit document instead of a scattered document in cases like this one is incorrect. Nevertheless, unit entries are appropriate for most other cases.
