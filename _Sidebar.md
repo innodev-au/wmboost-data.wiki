@@ -1,7 +1,7 @@
 * [Home] (Home)
 * [Quick Start] (Quick Start)
-* User Guide
-  * [Motivation] (Motivation)
+* [Motivation] (Motivation)
+* User Guide  
   * [Documents] (Documents)
   * [Getting Entries] (Getting Entry Values)
   * [Setting Entries] (Setting Entry Values)
