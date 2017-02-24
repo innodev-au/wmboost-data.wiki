@@ -29,6 +29,6 @@ Through the `isAssigned` comparison check we support this behaviour: if the list
 
 Notice that we can simply call ``listEntry.getValOrEmpty`` and directly iterate over the list. With the `NullValHandling.RETURN_DEFAULT`option, we get an empty list if the entry value is null.
 
-This implementation returns nothing when the list is not provided (which may be appropriate for the implementation of certain transformers). Also, null values in the list are allowed. A decision was made to return null if all values were null - we could've not assigned _max_ otherwise.
+Also, null values in the list are allowed. A decision was made to return null if all values were null - we could've not assigned _max_ otherwise.
 
 We could've simplified the code if had used Java 8 features but since the library is compatible with older Java versions, we show examples that also work in those versions.
