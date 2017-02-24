@@ -18,7 +18,7 @@ document.entry("releaseYear").put(2016);
 
 If you prefer compile safety to ensure the type you provide is indeed the one you intended, you may use _entryOf_ with the specific type to store:
 ```java
-Integer releaseYear= 2016;
+Integer releaseYear = 2016;
 // possibly more code in between
 document.entryOfInteger("releaseYear").put(releaseYear);
 ```
