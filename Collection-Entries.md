@@ -27,7 +27,7 @@ public static final void getMaxNum(IData pipeline) throws ServiceException {
 ```
 Through the `isAssigned` check we support this behaviour: if the list is not provided, nothing is returned. This is typically a good approach for the implementation of _transformer services_.
 
-Notice that we can simply call ``listEntry.getValOrEmpty`` and directly iterate over the list. With the `NullValHandling.RETURN_DEFAULT`option, we get an empty list if the entry value is null.
+Notice that we can simply call ``listEntry.getValOrEmpty`` and directly iterate over the list. With the `NullValHandling.RETURN_DEFAULT`option, we get an empty list if the entry value is null. An alternative is to use `NullValHandling.FAIL` to throw an exception with a message that indicates the entry key.
 
 Also, null values in the list are allowed. A decision was made to return null if all values were null - we could've not assigned _max_ otherwise.
 
