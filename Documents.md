@@ -1,4 +1,4 @@
-## Concepts
+### Concepts
 
 A document is a concept in webMethods that allows retrieving and manipulating data associated to an entity or group.
 
