@@ -42,7 +42,7 @@ Similarly to the boolean example, if the entry value is already an instance of R
 
 ### Options for Value Retrieval
 
-The entry interfaces contain multiple _get*_ methods:
+The entry interfaces contain multiple `get*` methods:
 
 * ``getVal``: use it when you expect the entry to exist
 * ``getNonNullVal``: use it when you expect the value to exist and also for it to be non-null
