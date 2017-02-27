@@ -39,7 +39,7 @@ RoundingMode mode = document.entry("roundingMode", RoundingMode.class).getNonNul
 
 Similarly to the boolean example, if the entry value is already an instance of RoundingMode, it's returned as is. If the entry is a String, the library attempts to convert the value. Values such "CEILING" and "FLOOR" would return the equivalent RoundingMode instance. A value such as "NOT_SURE" would throw a conversion exception. 
 
-> **Note:** Internally, wm-boost-data leverages conversion functionality from the Spring library.
+> **Note:** Internally, wm-boost-data leverages conversion functionality from [Spring](https://projects.spring.io/spring-framework/).
 
 ### Options for Value Retrieval
 
