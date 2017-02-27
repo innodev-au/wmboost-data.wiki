@@ -1,5 +1,7 @@
 **wmboost-data** is a free and open source Java library that makes it easier to access and manipulate documents in webMethods. It can be used for either server or client-side code.
 
+It provides an abstraction on top of classes like IData and IDataUtil that is easier to use. Behind the scenes, the types and structures expected by webMethods are used.
+
 ## Getting Started
 
 Refer to the [Quick Start] (Quick Start) section.
