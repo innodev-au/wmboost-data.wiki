@@ -45,17 +45,14 @@ Similarly to the boolean example, if the entry value is already an instance of R
 
 The entry interfaces contain multiple `get*` methods:
 
-* ``getVal``: use it when you expect the entry to exist
-* ``getNonNullVal``: use it when you expect the value to exist and also for it to be non-null
-* ``getValOrDefault``: use it to retrieve an optional value. If the entry doesn't exist, the provided default value is returned.
-* ``getValOrNull``: use it when you don't know if the entry exists. A null value is returned when either the entry doesn't exist or the actual entry value is null. Because there's no differentiation between those two cases, this method is not used as often as other alternatives. Typically, it's better to use a combination of `isAssigned` and `getVal`.
-
-| Method             | Entry Doesn't Exist   | Entry Contains Null Value        |  Entry Contains Non-Null Value|
-| -------------------|:----------------------|:---------------------------------|:-------------- |
-| **getVal**         | exception thrown      | _null_ returned                  | entry value   |
-| **getNonNullVal**  | exception thrown      | exception thrown                 | entry value   |
-| **getValOrNull**   | _null_ returned       | depends on _nullValHandling_ arg.| entry value   |
-| **getValOrDefault**| default value returned| depends on _nullValHandling_ arg.| entry value   |
+| Method                              | Entry Doesn't Exist   | Entry Contains Null Value        |  Entry Contains Non-Null Value|
+| ------------------------------------|:----------------------|:---------------------------------|:-------------- |
+| **getVal**                          | exception thrown      | _null_ returned                  | entry value   |
+| **getNonNullVal**                   | exception thrown      | exception thrown                 | entry value   |
+| **getValOrNull**                        | _null_ returned       | null returned                    | entry value   |
+| **getValOrNull** with _nullValHandling_ | _null_ returned       | depends on _nullValHandling_ arg.| entry value   |
+| **getValOrDefault**| default value returned| default value returne| entry value   |
+| **getValOrDefault** with _nullValHandling_| default value returned| depends on _nullValHandling_ arg.| entry value   |
 
 The _nullValHandling_ argument allows you to specify the behaviour when a null value is found. Options are: throwing an exception, returning null or returning the default value. When using `getValOrNull` and specifying to return the default value, _null_ is considered the default value.
 
