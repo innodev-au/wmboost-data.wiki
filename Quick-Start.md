@@ -25,11 +25,11 @@ Copy the following code:
 public static final void addNumToList(IData pipeline) throws ServiceException {
   Document pipeDoc = Documents.wrap(pipeline);
 
-  int num1 = pipeDoc.entryOfInteger("num1").getNonNullVal();
-  int num2 = pipeDoc.entryOfInteger("num2").getNonNullVal();
+  int num1 = pipeDoc.intEntry("num1").getNonNullVal();
+  int num2 = pipeDoc.intEntry("num2").getNonNullVal();
 
   int max = Math.max(num1, num2); 
-  pipeDoc.entryOfString("max").putConverted(max);
+  pipeDoc.stringEntry("max").putConverted(max);
 }
 ```
 
