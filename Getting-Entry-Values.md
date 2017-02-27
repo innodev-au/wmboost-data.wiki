@@ -3,13 +3,13 @@ Entries are associated to a type, such as String, Boolean or List<String>. An im
 boolean isActive = document.booleanEntry("active").getNonNullVal();
 ```
 There are two steps in retrieving a value:
-* An ``*entry`` method retrieves a reference to an entry
+* An _entry_ method retrieves a reference to an entry
 * A ``get*`` method retrieves the entry's value. This is done through a conversion, if necessary
 
 In the example, the entry could've been stored as a string or a Boolean object. If it's stored as a Boolean object, the value is returned as is. If it's stored as a string, the value is converted to Boolean when the get* method is invoked. Possible (case-insensitive) values include: "true", "false", "yes", "no", "on", "off", "0" and "1". To make the behaviour predictable, an invalid string value throws a conversion exception. This exception automatically indicates the entry's key, which makes troubleshooting easier.
 
 ### Entry Interfaces
-The following `*entry` methods are available:
+The following _entry_ methods are available:
 * Scalar
   * ``stringEntry``: for a String
   * ``booleanEntry``: for a Boolean
