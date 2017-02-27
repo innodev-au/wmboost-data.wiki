@@ -1,6 +1,6 @@
 Entries are associated to a type, such as String, Boolean or List<String>. An important feature is the automatic type conversion while retrieving an entry's value. This example retrieves the value of _active_ as a boolean:
 ```java
-boolean isActive = document.entryOfBoolean("active").getNonNullVal();
+boolean isActive = document.booleanEntry("active").getNonNullVal();
 ```
 There are two steps in retrieving a value:
 * An ``entry*`` method retrieves a reference to an entry
@@ -11,20 +11,20 @@ In the example, the entry could've been stored as a string or a Boolean object. 
 ### Entry Interfaces
 The following _entry*_ methods are available:
 * Scalar
-  * ``entryOfString``: for a String
-  * ``entryOfBoolean``: for a Boolean
-  * ``entryOfInteger``: for an Integer. Convenience methods for other numerical types are provided.
+  * ``stringEntry``: for a String
+  * ``booleanEntry``: for a Boolean
+  * ``intEntry``: for an Integer. Convenience methods for other numerical types are provided.
   * some others convenience methods
   * ``entry``: for the conversion of other classes
-* ``entryOfDocument``: an entry containing a nested document
+* ``docEntry``: an entry containing a nested document
 * Collections, which are similar to the scalar version but end in plural - with an "s" at the end
-  * ``entryOfStrings``: for a string collection
-  * ``entryOfBooleans``: for a boolean collection
-  * ``entryOfDocuments``:  for a _Document_ collection
+  * ``stringsEntry``: for a string collection
+  * ``booleansEntry``: for a boolean collection
+  * ``docsEntry``:  for a _Document_ collection
   * some other convenience methods
-  * ``entryOfCollection``: similar to _entry_. An overloaded version allows you to specify the class of collection members.
+  * ``collectionEntry``: similar to _entry_. An overloaded version allows you to specify the class of collection members.
 
-The ``entry`` and ``entryOfCollection`` methods allow specifying a class for which a convenience class is not provided. The following types are supported:
+The ``entry`` and ``collectionEntry`` methods allow specifying a class for which a convenience class is not provided. The following types are supported:
 * Enums
 * Other classes, such as BigInteger, AtomicLong and File
 * For any other class, including domain classes such as Product or Customer, you may retrieve the value with the cast done automatically for you. However, no conversion is performed. If you need to support other types, you may change the  default conversion service. Refer to the advanced section, [Document Factories](Document Factories) for more details.
@@ -62,12 +62,13 @@ The _nullValHandling_ argument allows you to specify the behaviour when a null v
 
 When you want to optionally retrieve values, you may use a combination of ``isAssigned()`` and ``getVal()``. For example, the following code is a snippet of a transformer that takes a string and returns a lower-case version. If the string is not provided, the pipeline is not modified. If the value is null, null is returned:
 ```java
-DocEntry<String> originalEntry = pipelineDoc.entryOfString("original");
+DocEntry<String> originalEntry = pipelineDoc.stringEntry("original");
 if (originalEntry.isAssigned()) {
     String originalString = originalEntry.getVal();
     String lowerString = (originalString != null) ? originalString.toLowerCase() : null;
-    pipelineDoc.entryOfString("lower").put(lowerString);
+
+    pipelineDoc.stringEntry("lower").put(lowerString);
 }
 ```
 
-> You could achieve the same result with a call to `pipelineDoc.containsKey("original")` instead of `originalEntry.isAssigned()`. However, the advantge of the approach in the example is that it's more refactor-safe. If you decided to rename the input variable _original_ to something like _originalValue_, you'd only need to change it once, even though it's referenced in two places.
+> You could achieve the same result with a call to `pipelineDoc.containsKey("original")` instead of `originalEntry.isAssigned()`. However, the advantage of the approach in the example is that it's more refactor-safe. If you decided to rename the input variable _original_ to something like _originalValue_, you'd only need to change it once, even though it's referenced in two places.
