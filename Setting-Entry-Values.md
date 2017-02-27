@@ -20,7 +20,7 @@ If you prefer compile safety to ensure the type you provide is indeed the one yo
 ```java
 Integer releaseYear = 2016;
 // possibly more code in between
-document.entryOfInteger("releaseYear").put(releaseYear);
+document.intEntry("releaseYear").put(releaseYear);
 ```
 This will prevent accidentally using another type, such as Float when _releaseYear_ was assigned.
 
@@ -32,5 +32,5 @@ The following example stores _releaseYear_ as a String. Note that the conversion
 ```java
 Integer releaseYear = 2016;
 // possibly more code in between
-document.entryOfString("releaseYear").putConverted(releaseYear);
+document.stringEntry("releaseYear").putConverted(releaseYear);
 ```
