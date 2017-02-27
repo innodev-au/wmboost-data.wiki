@@ -1,10 +1,10 @@
-When an entry contains a collection as a value, you may use the ``entryOfCollection`` method or the ``entryOf*s`` convenience methods in `Document`.
+When an entry contains a collection as a value, you may use the ``collectionEntry`` method or the ``*sEntry`` convenience methods in `Document`.
 
 The following example is the implementation of an Integration Server transformer. It takes an optional list of BigDecimal and returns the highest value:
 ```java
 public static final void getMaxNum(IData pipeline) throws ServiceException {
     Document pipeDoc = Documents.wrap(pipeline);
-    CollectionEntry<BigDecimal> listEntry = pipeDoc.entryOfBigDecimals("list");
+    CollectionEntry<BigDecimal> listEntry = pipeDoc.bigDecimalsEntry("list");
 
     if (listEntry.isAssigned()) {
         BigDecimal max = null;
@@ -20,7 +20,7 @@ public static final void getMaxNum(IData pipeline) throws ServiceException {
             }
         }
 	  
-	pipeDoc.entryOfBigDecimal("max").put(max); 
+	pipeDoc.bigDecimalEntry("max").put(max); 
     }
 
 }
