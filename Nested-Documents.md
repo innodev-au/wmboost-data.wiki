@@ -17,14 +17,14 @@ Let's populate the document in code
 Document invoice = Documents.create();
 invoice.entry("id").put("A654");
 invoice.entry("date").put("2017-02-12");
-invoice.entryOfBigDecimal("totalAmount").putConverted("340.00");
+invoice.bigDecimalEntry("totalAmount").putConverted("340.00");
 
-Document client = invoice.entryOfDocument("client").putNew();
+Document client = invoice.docEntry("client").putNew();
 client.entry("id").put("AC880");
 client.entry("businessName").put("ACME");
 client.entry("email").put("acme@example.org");
 ```
-The most important part is the use of `entryOfDocument` and `putNew`. This allows us to put and create a nested document in one go.
+The most important part is the use of `docEntry` and `putNew`. This allows us to put and create a nested document in one go.
 
 An alternative would've been to create the client first and link it to the invoice at the end:
 ```java
@@ -33,19 +33,19 @@ Document client = Documents.create();
 
 // Init all invoice values but client
 
-invoice.entryOfDocument("client").put(client);
+invoice.docEntry("client").put(client);
 ```
 
-> Note: as of version 1.0, one may also  use `entry `instead of `entryOfDocument`, resulting in `invoice.entry("client").put(client)`. Still, the use `entryOfDocument`is recommended due to compilation safety.
+> Note: as of version 1.0, one may also  use `entry `instead of `docEntry`, resulting in `invoice.entry("client").put(client)`. Still, the use `docEntry`is recommended due to compilation safety.
 
 ### Getting a Nested Document
 
 If we wanted to get an attribute from the nested document in another service, we could do this:
 ```java
 Document pipeDoc = Documents.wrap(pipeline);
-Document invoiceDoc = pipelineDoc.entryOfDocument("invoice").getNonNullVal(); 
-Document clientDoc = invoiceDoc.entryOfDocument("client").getNonNullVal();
-String businessName = clientDoc.entryOfString("businessName").getVal();
+Document invoiceDoc = pipelineDoc.docEntry("invoice").getNonNullVal(); 
+Document clientDoc = invoiceDoc.docEntry("client").getNonNullVal();
+String businessName = clientDoc.stringEntry("businessName").getVal();
 // do something with the business name
 ```
 
