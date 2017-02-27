@@ -9,7 +9,7 @@
   * [Other Operations] (Other Document and Entry Operations)
   * [Nested Documents] (Nested Documents)
   * Advanced
-    * [Unit and Scattered Entries] (Unit and Scattered Entries)
+    * [Unit and Split Entries] (Unit and Split Entries)
     * [Document Factories] (Document Factories)
 * Setting Up
   * [Distributions] (Distributions and Dependencies)
