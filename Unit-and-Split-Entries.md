@@ -25,7 +25,7 @@ List<Integer> years = document.intsEntry("novelPrizeYears").getVal();
 
 There certain types of documents  that may contain more than one entry for a given key. Documents that result from parsing XML content with lists are one example.
 
-In this library, a **split entry** has its value divided into multiple entries. All entries share the same key.
+In this library, a **split entry** has its value divided into multiple entries. All entries share the same key. Note that this structures resemble more a multi-valued map (such as [the one in Guava](https://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Multimap.html)) more than a java.util.Map.
 
 Let's consider the following document:
 * name: Marie Curie
