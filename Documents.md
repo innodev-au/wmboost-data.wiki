@@ -23,7 +23,7 @@ public static final void addNumToList(IData pipeline) throws ServiceException {
 }
 ```
 
-You may also create a new document like this:
+You may also create a new document with code like this:
 ```java
 Document doc1 = Documents.create();
 // do something with the document
