@@ -5,7 +5,7 @@ Invoke the ``remove`` method to remove an entry:
 document.entry("releaseYear").remove();
 ```
 
-The typed entry references also allow you to remove an entry. However, note that the type and its conversion is not taken into account. For instance, invoking ``document.entryOfInteger("releaseYear").remove()`` removes the entry even if the value was actually an enum.
+The typed entry references also allow you to remove an entry. However, note that the type and its conversion is not taken into account. For instance, invoking ``document.intEntry("releaseYear").remove()`` removes the entry even if the value was actually an enum.
 
 Note that the `remove()` method is strict.: if there's no entry with the key, an exception is thrown. If you'd rather use a more lenient approach, then do this:
 ```java
