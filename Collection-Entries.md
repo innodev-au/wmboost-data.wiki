@@ -20,7 +20,7 @@ public static final void getMaxNum(IData pipeline) throws ServiceException {
             }
         }
 	  
-	pipeDoc.bigDecimalEntry("max").put(max); 
+        pipeDoc.bigDecimalEntry("max").put(max); 
     }
 
 }
