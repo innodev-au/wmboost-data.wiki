@@ -17,7 +17,7 @@ _novelPrizeYears_ contains a collection with 2 elements. It's still considered a
 
 We could retrieve _novelPrizeYears_ with code like this:
 ```java
-List<Integer> years = document.entryOfIntegers("novelPrizeYears").getVal();
+List<Integer> years = document.intsEntry("novelPrizeYears").getVal();
 ```
 > Note: _get_ and _put_ methods in webMethods' `IDataUtil `class treat entries as unit entries. 
 
@@ -38,4 +38,4 @@ Note that in this case the _novelPrizeYear_ is a split entry. The following code
 List<Integer> years = document.intsSplitEntry("novelPrizeYear").getValOrEmpty();
 ```
 
-> It would've been possible to call `document.entryOfIntegers("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating line as a unit entry instead of a split entry in cases like this one is incorrect. Nevertheless, unit entries are appropriate for most other cases.
+> It would've been possible to call `document.intsEntry("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating line as a unit entry instead of a split entry in cases like this one is incorrect. Nevertheless, unit entries are appropriate for most other cases.
