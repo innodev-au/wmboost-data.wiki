@@ -21,11 +21,11 @@ List<Integer> years = document.entryOfIntegers("novelPrizeYears").getVal();
 ```
 > Note: _get_ and _put_ methods in webMethods' `IDataUtil `class treat entries as unit entries. 
 
-### Scattered Entries
+### Split Entries
 
 There certain types of documents  that may contain more than one entry for a given key. Documents that result from parsing XML content with lists are one example.
 
-In this library, a **scattered entry** has a value stored in multiple entries. All entries share the same key.
+In this library, a **split entry** has its value divided into multiple entries. All entries share the same key.
 
 Let's consider the following document:
 * name: Marie Curie
