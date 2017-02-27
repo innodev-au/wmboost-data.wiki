@@ -13,7 +13,7 @@ In wmboost-data, the main interface is ``Document``, which represents an Integra
 
 Data in _Document_ instances are internally backed by com.wm.data.IData instances because that's what Integration Server expects. Having said that, for typical implementations, you'll hardly need to access IData or IDataUtil methods.
 
-In order to get a _Document_ instance you may wrap an existing _IData_ instance. You would do that typically when implementing a custom Integration Server Java service, as in:
+In order to get a `Document` instance you may wrap an existing _IData_ instance. You would do that typically when implementing a custom Integration Server Java service, as in:
 ```java
 import au.com.innodev.wmboost.data.preset.Documents;
 // ...
@@ -29,7 +29,7 @@ Document doc1 = Documents.create();
 // do something with the document
 ```
 
-_Document_ contains methods to:
+`Document` contains methods to:
 * retrieve the value for an entry
 * set the value for an entry
 * determine whether an entry with a given key exists
