@@ -33,9 +33,9 @@ Let's consider the following document:
 * novelPrizeYear: 1903
 * novelPrizeYear: 1911
 
-Note that in this case the _novelPrizeYear_ is a scattered entry. The following code retrieves its value as a list:
+Note that in this case the _novelPrizeYear_ is a split entry. The following code retrieves its value as a list:
 ```java
-List<Integer> years = document.scatteredOfIntegers("novelPrizeYear").getValOrEmpty();
+List<Integer> years = document.intsSplitEntry("novelPrizeYear").getValOrEmpty();
 ```
 
-> It would've been possible to call `document.entryOfIntegers("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating line as a unit document instead of a scattered document in cases like this one is incorrect. Nevertheless, unit entries are appropriate for most other cases.
+> It would've been possible to call `document.entryOfIntegers("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating line as a unit entry instead of a split entry in cases like this one is incorrect. Nevertheless, unit entries are appropriate for most other cases.
