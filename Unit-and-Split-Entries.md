@@ -33,7 +33,9 @@ Let's consider the following document:
 * novelPrizeYear: 1903
 * novelPrizeYear: 1911
 
-Note that in this case the _novelPrizeYear_ is a split entry. The following code retrieves its value as a list:
+_novelPrizeYear_ is a split entry. The entry values have been divided into two entries.
+
+ The following code retrieves its value as a list:
 ```java
 List<Integer> years = document.intsSplitEntry("novelPrizeYear").getValOrEmpty();
 ```
