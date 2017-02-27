@@ -43,7 +43,7 @@ Similarly to the boolean example, if the entry value is already an instance of R
 
 ### Options for Value Retrieval
 
-The entry interfaces contain multiple `get*` methods:
+The entry interfaces contain multiple _get value_ methods:
 
 | Method                              | Entry Doesn't Exist   | Entry Contains Null Value        |  Entry Contains Non-Null Value|
 | ------------------------------------|:----------------------|:---------------------------------|:-------------- |
