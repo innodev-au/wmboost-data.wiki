@@ -9,14 +9,14 @@ There are two methods:
 * ``putConverted``: converts the provided value and puts the converted value
 
 ### put
-Similarly, to get an entry, you first invoke an _entry*_ method and then invoke a put* method.
+Similarly, to get an entry, you first invoke a `*entry` method and then invoke a put* method.
 
 The following example sets an Integer value of 900 to the _releaseYear_ entry:
 ```java
 document.entry("releaseYear").put(2016);
 ```
 
-If you prefer compile safety to ensure the type you provide is indeed the one you intended, you may use _entryOf_ with the specific type to store:
+If you prefer compile safety to ensure the type you provide is indeed the one you intended, you may use one of the`*Entry` methods with the specific type to store. The following example uses `intEntry` to ensure an Integer value is provided:
 ```java
 Integer releaseYear = 2016;
 // possibly more code in between
