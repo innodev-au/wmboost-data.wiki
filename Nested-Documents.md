@@ -36,7 +36,7 @@ Document client = Documents.create();
 invoice.docEntry("client").put(client);
 ```
 
-> Note: as of version 1.0, one may also  use `entry `instead of `docEntry`, resulting in `invoice.entry("client").put(client)`. Still, the use `docEntry`is recommended due to compilation safety.
+> It's possible to use `entry `instead of `docEntry`, resulting in code like `invoice.entry("client").put(client)`. Still, the use `docEntry` may be preferred due to its compilation safety.
 
 ### Getting a Nested Document
 
