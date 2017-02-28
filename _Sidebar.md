@@ -8,6 +8,7 @@
   * [Collection Entries] (Collection Entries)
   * [Other Operations] (Other Document and Entry Operations)
   * [Nested Documents] (Nested Documents)
+  * [Javadoc] (JavaDoc)
   * Advanced
     * [Unit and Split Entries] (Unit and Split Entries)
     * [Document Factories] (Document Factories)
