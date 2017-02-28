@@ -1,0 +1,1 @@
+Javadoc of the latest version is available [here](https://innodev-au.github.io/wmboost-data-doc/latest/javadoc/).
