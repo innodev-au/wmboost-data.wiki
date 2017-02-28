@@ -38,7 +38,9 @@ for(String key: document.getKeys()) {
 
 ### Getting All Entries
 
-Sometimes is necessary to get all entries for the implementation of a sophisticated Java service, such as one that copies entries that start with an underscore from one document to another.
+Sometimes is necessary to get all entries for the implementation of a sophisticated Java service. Use `getAllEntries` for this.
+
+The following example copies entries that start with an underscore from the pipeline and exposes them under an entry named `withUnderscore`.
 
 In Java 7, you'd do something like this:
 ```java
@@ -53,13 +55,13 @@ try (EntryIterableResource entries = pipeDoc.getAllEntries()) {
         }
     }
 }
-pipeDoc.docEntry("newDoc").put(newDoc);
+pipeDoc.docEntry("withUnderscore").put(newDoc);
 ```
 
 Note that (unfortunately) we needed to not only iterate on the entries but also surround it with a try-with resources block. This is necessary because IDataCursor instances are used internally.
 
 ### Getting Unit Entries
-To get unit entries.
+To get unit entries invoke the `getUnitEntries` method.
 
 ```java
 for (KeyValue entry : document.getUnitEntries()) {
