@@ -59,13 +59,12 @@ pipeDoc.docEntry("newDoc").put(newDoc);
 Note that (unfortunately) we needed to not only iterate on the entries but also surround it with a try-with resources block. This is necessary because IDataCursor instances are used internally.
 
 ### Getting unit entries
+To get unit entries.
+
 ```java
-try (EntryIterableResource entries = document.getAllEntries()) {
-    for (KeyValue entry : entries) {
-        String key = entry.getKey();
-        if (key.startsWith("_")) {
-            anotherDocument.entry().put(entry.getValue());
-        }
-    }
+for (KeyValue entry : document.getUnitEntries()) {
+  // Do something with entry
 }
 ```
+
+For more information about unit entries, refer to the [Unit and Split Entries section](Unit and Split Entries).
