@@ -17,3 +17,4 @@
 * Source Code
   * [Building] (Building from Source Code)
   * [Contributing] (Contributing)
+  * [Possible Enhancements] (Possible Enhancements)
