@@ -42,7 +42,25 @@ Sometimes is necessary to get all entries for the implementation of a sophistica
 
 In Java 7, you'd do something like this:
 ```java
-try (DocEntryIterableResource entries = document.getEntries()) {
+Document pipeDoc = Documents.wrap(pipeline);
+Document newDoc= Documents.wrap(pipeline);
+
+try (EntryIterableResource entries = pipeDoc.getAllEntries()) {
+    for (KeyValue entry : entries) {
+        String key = entry.getKey();
+        if (key.startsWith("_")) {
+            newDoc.entry(key).put(entry.getValue());
+        }
+    }
+}
+pipeDoc.docEntry("newDoc").put(newDoc);
+```
+
+Note that (unfortunately) we needed to not only iterate on the entries but also surround it with a try-with resources block. This is necessary because IDataCursor instances are used internally.
+
+### Getting unit entries
+```java
+try (EntryIterableResource entries = document.getAllEntries()) {
     for (KeyValue entry : entries) {
         String key = entry.getKey();
         if (key.startsWith("_")) {
@@ -51,5 +69,3 @@ try (DocEntryIterableResource entries = document.getEntries()) {
     }
 }
 ```
-
-Note that (unfortunately) we needed to not only iterate on the entries but also surround it with a try-with resources block. This is necessary because IDataCursor instances are used internally.
