@@ -1,3 +1,5 @@
+## Removing
+
 ### Removing an Entry
 
 Invoke the ``remove`` method to remove an entry:
@@ -17,6 +19,9 @@ To remove all entries in a document, invoke:
 ```java
 document.clear();
 ```
+
+## Getting Keys and Entries
+
 ### Checking whether an Entry Exists
 
 If all you want is to check whether an entry with a key, such as _description_ exists, then use this:
