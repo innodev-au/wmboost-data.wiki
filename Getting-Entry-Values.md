@@ -69,4 +69,4 @@ if (originalEntry.isAssigned()) {
 }
 ```
 
-> You could achieve the same result with a call to `pipelineDoc.containsKey("original")` instead of `originalEntry.isAssigned()`. However, the advantage of the approach in the example is that it's more refactor-safe. If you decided to rename the input variable _original_ to something like _originalValue_, you'd only need to change it once, even though it's referenced in two places.
+> You could achieve the same result with a call to `pipelineDoc.containsKey("original")` instead of `originalEntry.isAssigned()`. However, the advantage of the approach in the example is that it's more refactor-safe. If you decided to rename the input variable _original_ to something like _originalValue_, you'd only need to change the string value "original" once, even though it's referenced in two places.
