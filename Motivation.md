@@ -5,7 +5,7 @@ This library was created out of the need of reusable code to minimise the effort
 It provides an abstraction for Integration Server documents. Compared to coding directly with IData and IDataUtil, you get:
 * Less boilerplate code
 * An easy-to-use and consistent abstraction
-* predictable and extensible automatic type conversion for input and output
+* Predictable and extensible automatic type conversion for input and output
 * Uses collections as opposed to arrays
 * Allows setting expectations about values being retrieved. For instance, it makes it easy to say that you want to retrieve a mandatory parameter in your service implementation
 * Easier nested documents manipulation
