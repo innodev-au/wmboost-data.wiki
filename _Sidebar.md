@@ -17,5 +17,5 @@
   * [Installation] (Installation) 
 * Source Code
   * [Building] (Building from Source Code)
-  * [Contributing] (Contributing)
+  * [Issues and Contributing] (Issues and Contributing)
   * [Possible Enhancements] (Possible Enhancements)
