@@ -1,14 +1,21 @@
+## Pre-Requisites
+
+You'll need access to Designer and access to the filesystem where Integration Server is installed.
+
 ## Getting the Library
 
-Download the `wmboost-data-x-standalone` JAR from the [releases section] (https://github.com/innodev-au/wmboost-data/releases/), where _x_ is the latest version number.
+Go to the [releases section] (https://github.com/innodev-au/wmboost-data/releases/) and download the following JAR files:
+  * `wmboost-data-x-standalone.jar`
+  * `wmboost-data-x-source.jar`
+  * `wmboost-data-x-javadoc.jar`
 
 ## Installing the Library in the Server
 
-For this example, create a new Integration Server package named _Example1_ with Designer.
+For this example, go to Designer and create a new Integration Server package named _Example1_.
 
-On the webMethods server, copy the downloaded JAR into the code/jars folder inside your IS package on the server. For instance, for package _Example1_ and assuming a base installation path of C:\SoftwareAG\IntegrationServer, then use:
-* for webMethods 9.6 or higher: C:\SoftwareAG\IntegrationServer\instances\_default_\packages\Example1, where _default_ is the name of your Integration Server instance
-* for previous versions: C:\SoftwareAG\IntegrationServer\packages\Example1
+On the webMethods server, copy the downloaded JAR files into the `code/jars` folder inside your IS package on the server. For instance, for package _Example1_ and assuming a base installation path of C:\SoftwareAG\IntegrationServer, then use:
+* for webMethods 9.6 or higher: `C:\SoftwareAG\IntegrationServer\instances\default\packages\Example1\code\jars`, where _default_ is the name of your Integration Server instance
+* for previous versions: `C:\SoftwareAG\IntegrationServer\packages\Example1\code\jars`
 
 > Refer to the Integration Server Administration Guide for more information about using custom JARs.
 
@@ -16,11 +23,11 @@ On the webMethods server, copy the downloaded JAR into the code/jars folder insi
 
 In this example, we'll implement a Java service that returns the maximum of two numbers. The result is returned in a string variable.
 
-In Designer, locate the _Example1_ package and create a new folder named _example1_. Inside it, create a new Java service called _increment_.
+Go to Designer and locate the _Example1_ package. Create a new folder named _example1_. Inside it, create a new Java service called _addNumToList_. In the Input/Output tab add _num1_ and _num2_ as two input strings and _max_ as an output string.
 
-Add the JAR you downloaded previously and copy it into the _lib_ folder of the _Example1_ project under the Java perspective. Refer to the Designer documentation for more information on this step.
+In Designer, go to the Java perspective. Locate the Java project for the _Example1_ package. Get the JAR files you downloaded previously and copy them into the _lib_ folder inside the _Example1_ java project.
 
-Copy the following code:
+Copy the following code inside the :
 ```java
 public static final void addNumToList(IData pipeline) throws ServiceException {
   Document pipeDoc = Documents.wrap(pipeline);
@@ -34,10 +41,9 @@ public static final void addNumToList(IData pipeline) throws ServiceException {
 ```
 
 and add the appropriate source code imports at the top of the Java file:
+
 ```java
 import au.com.innodev.wmboost.data.preset.Documents;
 ```
-
-Switch to the Input/Output tab and add _num1_ and _num2_ as two input strings and _max_ as an output string.
 
 After saving the changes, you're ready to run the service to try it in action.
