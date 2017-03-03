@@ -27,7 +27,7 @@ Go to Designer and locate the _Example1_ package. Create a new folder named _exa
 
 In Designer, go to the Java perspective. Locate the Java project for the _Example1_ package. Get the JAR files you downloaded previously and copy them into the _lib_ folder inside the _Example1_ java project.
 
-Copy the following code inside the :
+Go back to the Service Development perspective and select the Java service you created. Switch to the _Source_ tab and copy the following code inside the _addNumToList _method:
 ```java
 public static final void addNumToList(IData pipeline) throws ServiceException {
   Document pipeDoc = Documents.wrap(pipeline);
@@ -40,10 +40,12 @@ public static final void addNumToList(IData pipeline) throws ServiceException {
 }
 ```
 
-and add the appropriate source code imports at the top of the Java file:
+then add the appropriate source code imports at the top of the Java file:
 
 ```java
 import au.com.innodev.wmboost.data.preset.Documents;
 ```
 
-After saving the changes, you're ready to run the service to try it in action.
+Save the changes to the service. 
+
+You're now ready to run the service to try it in action.
