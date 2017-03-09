@@ -23,7 +23,7 @@ On the webMethods server, copy the downloaded JAR files into the `code/jars` fol
 
 In this example, we'll implement a Java service that returns the maximum of two numbers. The result is returned in a string variable.
 
-Go to Designer and locate the _Example1_ package. Create a new folder named _example1_. Inside it, create a new Java service called _addNumToList_. In the Input/Output tab add _num1_ and _num2_ as two input strings and _max_ as an output string.
+Go to Designer and locate the _Example1_ package. Create a new folder named _example1_. Inside it, create a new Java service called _addNumToList_. Go to the Input/Output tab to add add _num1_ and _num2_ as two input strings and _max_ as an output string.
 
 In Designer, go to the Java perspective. Locate the Java project for the _Example1_ package. Get the JAR files you downloaded previously and copy them into the _lib_ folder inside the _Example1_ java project.
 
