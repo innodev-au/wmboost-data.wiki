@@ -2,7 +2,7 @@
 
 A document is a concept in webMethods that allows retrieving and manipulating data associated to an entity or group.
 
-A document consists of entries. An **entry** is a key/value pair. For instance, a document representing a product may have the following entries:
+A document consists of entries. An **entry** is a key/value pair. For instance, a document representing a product may have the following entries (as shown in the webMethods UI):
 
 ![Document Example](resources/img/product_document.png)
 
