@@ -37,5 +37,7 @@ Document doc1 = Documents.create();
 * retrieve the value for an entry
 * set the value for an entry
 * determine whether an entry with a given key exists
-* get all keys and get all entries
-* remove an entry and clear all entries
+* get keys
+* get all entries
+* remove an entry
+* clear all entries
