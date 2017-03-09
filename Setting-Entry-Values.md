@@ -34,3 +34,5 @@ Integer releaseYear = 2016;
 // possibly more code in between
 document.stringEntry("releaseYear").putConverted(releaseYear);
 ```
+
+The only caveat with `putConverted` is that it's not compile-safe. If you passed a value that couldn't be converted, an exception would be thrown at run time.
