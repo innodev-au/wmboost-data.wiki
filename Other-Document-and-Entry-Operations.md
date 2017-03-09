@@ -29,7 +29,7 @@ If all you want is to check whether an entry with a key, such as _description_ e
 document.containsKey("description")
 ```
 
-If after checking for existence you'll retrieve the value, it's better to use a combination of ``isAssigned()`` and ``getVal()`` as shown in the example in [Editing Documents and Entries](Editing Documents and Entries).
+If after checking for existence you'll retrieve the value, it's better to use a combination of ``isAssigned()`` and ``getVal()`` as shown in the example in [Documents and Entries](Documents and Entries).
 
 ### Getting all Entry Keys
 
