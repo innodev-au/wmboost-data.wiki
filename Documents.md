@@ -51,4 +51,4 @@ In this example, all entry values are stored as strings. Object types are also p
 
 In a programming language, one would typically prefer more specific types, such as a boolean for the _active_ entry. However, in certain integration flows, it's not uncommon for many entry values to be stored as strings.
 
-In your flow service implementation, wmboost-data makes it easy to use the most appropriate Java type (such as boolean) even if the value is stored as another type (such as a string).
+In your flow service implementation, wmboost-data makes it easy to use the most appropriate Java type (such as boolean) even if the value is stored as another type (such as string).
