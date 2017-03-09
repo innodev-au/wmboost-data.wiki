@@ -4,13 +4,12 @@ A document is a concept in webMethods that allows retrieving and manipulating da
 
 A document consists of entries. An **entry** is a key/value pair. For instance, a document representing a product may have the following entries (as shown in the webMethods UI):
 
-![Document Example](resources/img/product_document_example.png)
+* manufacturer: ACME
+* name: Wonder Washing Machine
+* active: true
+* releaseYear: 2016
 
 In the first entry, the **key** is _manufacturer_ and the **value** is _ACME_.
-
-In this example, all entry values are stored as strings. Object types are also possible, which include specific types such as boolean and Integer. 
-
-> In a programming language, one would typical prefer using more specific types, such as a boolean for the _active_ entry. However, in certain integration flows, it's not uncommon for certain entry values to be stored as strings. In your flow service implementation, wmboost-data makes it easy to use the most appropriate Java type by handling the conversion to that type.
 
 ### Document Interface
 In wmboost-data, the main interface is ``Document``, which represents an Integration Server document.
@@ -41,3 +40,15 @@ Document doc1 = Documents.create();
 * get all entries
 * remove an entry
 * clear all entries
+
+### Entry Value Type
+
+The following example shows how webMethods could store the product document shown previously:
+
+![Document Example](resources/img/product_document_example.png)
+
+In this example, all entry values are stored as strings. Object types are also possible, which include specific types such as boolean and Integer. In addition, lists are also possible.
+
+In a programming language, one would typically prefer more specific types, such as a boolean for the _active_ entry. However, in certain integration flows, it's not uncommon for many entry values to be stored as strings.
+
+In your flow service implementation, wmboost-data makes it easy to use the most appropriate Java type (such as boolean) even if the value is stored as another type (such as a string).
