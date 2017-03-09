@@ -8,7 +8,7 @@ A document consists of entries. An **entry** is a key/value pair. For instance, 
 * active: true
 * releaseYear: 2016
 
-In the first entry, the key is _manufacturer_ and the value is _ACME_.
+In the first entry, the **key** is _manufacturer_ and the **value** is _ACME_.
 
 ### Document Interface
 In wmboost-data, the main interface is ``Document``, which represents an Integration Server document.
