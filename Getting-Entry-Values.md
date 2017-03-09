@@ -17,7 +17,7 @@ The following _entry_ methods are available:
   * some others convenience methods
   * ``entry``: for the conversion of other classes
 * ``docEntry``: an entry containing a nested document
-* Collections, which are similar to the scalar version but end in plural - with an "s" at the end
+* Collections, which are similar to the scalar version but end in plural - with an "s" at the end of the type name
   * ``stringsEntry``: for a String collection
   * ``booleansEntry``: for a Boolean collection
   * `intsEntry`: for an Integer collection
