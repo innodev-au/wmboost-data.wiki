@@ -34,7 +34,7 @@ In Designer, go to the Java perspective. Locate the Java project for the _Exampl
 
 ![Lib](resources/img/quick_start_lib.png)
 
-Go back to the Service Development perspective and select the Java service you created. Switch to the _Source_ tab and copy the following code inside the _addNumToList _method:
+Go back to the Service Development perspective and select the Java service you created. Switch to the _Source_ tab and copy the following code inside the _addNumToList_ method:
 ```java
 public static final void addNumToList(IData pipeline) throws ServiceException {
   Document pipeDoc = Documents.wrap(pipeline);
