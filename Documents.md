@@ -8,7 +8,7 @@ A document consists of entries. An **entry** is a key/value pair. For instance, 
 
 In the first entry, the **key** is _manufacturer_ and the **value** is _ACME_.
 
-In this example, all entry values are stored as strings. Object types are also possible, which include specific types such as boolean and number. 
+In this example, all entry values are stored as strings. Object types are also possible, which include specific types such as boolean and Integer. 
 
 > In a programming language, one would typical prefer using more specific types, such as a boolean for the _active_ entry. However, in certain integration flows, it's not uncommon for certain entry values to be stored as strings. In your flow service implementation, wmboost-data makes it easy to use the most appropriate Java type by handling the conversion to that type.
 
