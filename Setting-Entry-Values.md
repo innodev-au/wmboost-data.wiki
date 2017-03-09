@@ -26,7 +26,7 @@ This will prevent accidentally using another type, such as Float when _releaseYe
 
 ### putConverted
 
-The _putConverted_ method is used to automatically convert a value to the desired type, especially as String, which is very common in webMethods documents. 
+The `putConverted` method is used to automatically convert a value to the desired type, especially as String, which is very common in webMethods documents. 
 
 The following example stores _releaseYear_ as a String. Note that the conversion from Integer to String is performed automatically.
 ```java
@@ -35,4 +35,4 @@ Integer releaseYear = 2016;
 document.stringEntry("releaseYear").putConverted(releaseYear);
 ```
 
-The only caveat with `putConverted` is that it's not compile-safe. If you passed a value that couldn't be converted, an exception would be thrown at run time.
+The only caveat with `putConverted` is that it's not compile-safe. If you pass a value that can't be converted, an exception is thrown at run time.
