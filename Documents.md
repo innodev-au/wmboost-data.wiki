@@ -51,6 +51,6 @@ In this example, all entry values are stored as strings.
 
 Integration Server also supports object types, which include specific types such as Boolean and Integer. In addition, lists are also possible.
 
-In a programming language, one would typically prefer more specific types, such as a boolean for the _active_ entry. However, in certain integration flows, it's not uncommon for certain entry values to be stored as strings even when the value is actually a boolean or a number.
+In a programming language, one would typically prefer more specific types, such as a boolean for the _active_ entry. However, in certain integration flows, it's not uncommon for certain entry values to be stored as strings even when the value could be conceptually considered a boolean or a number. URL query parameters, text files and XML values are some cases where entries would originate as a string.
 
 In your flow service implementation, wmboost-data makes it easy to use the most appropriate Java type (such as Boolean) even if the value is stored as another type (such as String).
