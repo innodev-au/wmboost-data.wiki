@@ -40,4 +40,4 @@ _novelPrizeYear_ is a split entry. The entry values have been divided into two e
 List<Integer> years = document.intsSplitEntry("novelPrizeYear").getValOrEmpty();
 ```
 
-> It would've been possible to call `document.intsEntry("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating line as a unit entry instead of a split entry in cases like this one is incorrect. Nevertheless, unit entries are appropriate for most other cases.
+> It would've been possible to call `document.intsEntry("novelPrizeYear").getVal()`, which would've returned only the the first year. Treating _novelPrizeYear_ as a unit entry instead of a split entry in cases like this one is incorrect. Nevertheless, unit entries are appropriate for most other cases.
