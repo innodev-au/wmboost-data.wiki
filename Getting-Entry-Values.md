@@ -8,7 +8,7 @@ There are two steps in retrieving a value:
 
 In the example, the entry could've been stored either as a string or a Boolean object. If it's stored as a Boolean object, the value is returned as is. If it's stored as a string, the value is converted to Boolean when the get* method is invoked. Possible (case-insensitive) values include: "true", "false", "yes", "no", "on", "off", "0" and "1". To make the behaviour predictable, an invalid string value such as _hello_ throws a conversion exception. This exception automatically indicates the entry's key, which makes troubleshooting easier.
 
-### Entry Interfaces
+## Entry Interfaces
 The following _entry_ methods are available:
 * Scalar
   * ``stringEntry``: for a String
@@ -41,7 +41,7 @@ Similarly to the boolean example, if the entry value is already an instance of R
 
 > **Note:** Internally, wm-boost-data leverages conversion functionality from [Spring](https://projects.spring.io/spring-framework/).
 
-### Options for Value Retrieval
+## Options for Value Retrieval
 
 The entry interfaces contain multiple _get value_ methods:
 
@@ -56,7 +56,13 @@ The entry interfaces contain multiple _get value_ methods:
 
 The _nullValHandling_ argument allows you to specify the behaviour when a null value is found. Options are: throwing an exception, returning null or returning the default value. When using `getValOrNull` and specifying to return the default value, _null_ is considered the default value.
 
-### Combining isAssigned and getVal
+### String Values
+
+Due to the prevalence of string-valued entries, there are more getters available when you use `document.stringEntry`:
+* getNonEmptyVal: like getNonNullVal but also ensures that the string values is not empty
+* getNonBlankVal: like getNonNullVal but also ensures that the string values is not blank, i.e., doesn't only contain blanks characters, such as spaces
+
+## Combining isAssigned and getVal
 
 When you want to optionally retrieve values, you may use a combination of ``isAssigned()`` and ``getVal()``. For example, the following code is a snippet of a transformer that takes a string and returns a lower-case version. If the string is not provided, the pipeline is not modified. If the value is null, null is returned:
 ```java
