@@ -13,8 +13,11 @@ Go to the [releases section] (https://github.com/innodev-au/wmboost-data/release
 
 For this example, go to Designer and create a new Integration Server package named _Example1_.
 
+  ![New Package](resources/img/quick_start_new_pckg.png)
+
 On the webMethods server, copy the downloaded JAR files into the `code/jars` folder inside your IS package on the server. For instance, for package _Example1_ and assuming a base installation path of C:\SoftwareAG\IntegrationServer, then use:
 * for webMethods 9.6 or higher: `C:\SoftwareAG\IntegrationServer\instances\default\packages\Example1\code\jars`, where _default_ is the name of your Integration Server instance
+  ![Folders](resources/img/quick_start_copied_files.png)
 * for previous versions: `C:\SoftwareAG\IntegrationServer\packages\Example1\code\jars`
 
 > Refer to the Integration Server Administration Guide for more information about using custom JARs.
@@ -24,8 +27,10 @@ On the webMethods server, copy the downloaded JAR files into the `code/jars` fol
 In this example, we'll implement a Java service that returns the maximum of two numbers. The result is returned in a string variable.
 
 Go to Designer and locate the _Example1_ package. Create a new folder named _example1_. Inside it, create a new Java service called _addNumToList_. Go to the Input/Output tab to add add _num1_ and _num2_ as two input strings and _max_ as an output string.
+![I O](resources/img/quick_start_i_o.png)
 
 In Designer, go to the Java perspective. Locate the Java project for the _Example1_ package. Get the JAR files you downloaded previously and copy them into the _lib_ folder inside the _Example1_ java project.
+![Lib](resources/img/quick_start_lib.png)
 
 Go back to the Service Development perspective and select the Java service you created. Switch to the _Source_ tab and copy the following code inside the _addNumToList _method:
 ```java
