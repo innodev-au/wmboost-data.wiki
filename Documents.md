@@ -11,13 +11,13 @@ A document consists of entries. An **entry** is a key/value pair. For instance, 
 ### Document Interface
 In wmboost-data, the main interface is ``Document``, which represents an Integration Server document.
 
-Data in _Document_ instances are internally backed by com.wm.data.IData instances because that's what Integration Server expects. Having said that, for typical implementations, you'll hardly need to access IData or IDataUtil methods.
+Data in `Document` instances are internally backed by `com.wm.data.IData` instances because that's what Integration Server expects. Having said that, for typical implementations, you'll hardly need to access `IData` or `IDataUtil` methods.
 
-In order to get a `Document` instance you may wrap an existing _IData_ instance. You would do that typically when implementing a custom Integration Server Java service, as in:
+In order to get a `Document` instance you may wrap an existing `IData` instance. You would typically do that when implementing a custom Integration Server Java service, such as the following:
 ```java
 import au.com.innodev.wmboost.data.preset.Documents;
 // ...
-public static final void addNumToList(IData pipeline) throws ServiceException {
+public static final void myService(IData pipeline) throws ServiceException {
     Document pipeDoc = Documents.wrap(pipeline);
     // do something with the document
 }
