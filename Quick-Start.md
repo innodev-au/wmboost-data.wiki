@@ -20,8 +20,6 @@ On the webMethods server, copy the downloaded JAR files into the `code/jars` fol
   ![Folders](resources/img/quick_start_copied_files.png)
 * for previous versions: `C:\SoftwareAG\IntegrationServer\packages\Example1\code\jars`
 
-> Refer to the Integration Server Administration Guide for more information about using custom JARs.
-
 ## Implementing a Java Service with the Library
 
 In this example, we'll implement a Java service that returns the maximum of two numbers. The result is returned in a string variable.
