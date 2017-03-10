@@ -65,5 +65,5 @@ The example presented here is mainly for illustrative purposes, but these consid
 
 * Integers are used in this example because they are very popular. If you expect larger numbers, another type such as long or even BigInteger would be more appropriate. If the value had decimal numbers, double or BigDecimal would be good options.
 
-* webMethods comes with the `pub.math:max` built-in service. Taking aside the difference that it takes a list instead of two elements, the implementation in the example has a flexibility advantage. `pub.math:max` only takes strings whereas our example also accepts instances of Long, BigInteger, etc. If a conversion to Integer was necessary, it'd performed automatically. As you'd expect, if a value can't be converted, an exception is raised.
+* webMethods comes with the `pub.math:max` built-in service. Taking aside the difference that it takes a list instead of two elements, the implementation in the example has a flexibility advantage. `pub.math:max` only takes strings whereas our example also accepts instances of Long, BigInteger, etc. If a conversion to Integer was necessary, it'd be performed automatically. As you'd expect, if a value can't be converted, an exception is raised.
 
