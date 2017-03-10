@@ -61,7 +61,7 @@ You're now ready to run the service to try it in action. If you enter 8 and 3 as
 
 ## About the Example
 
-The example is mainly for illustrative purposes, but these considerations are important going further.
+The example presented here is mainly for illustrative purposes, but these considerations are important:
 
 * Integers are used in this example because they are very popular. If you expect larger numbers, another type such as long or even BigInteger would be more appropriate. If the value had decimal numbers, double or BigDecimal would be good options.
 
