@@ -67,5 +67,5 @@ The example presented here is mainly for illustrative purposes, but these consid
 
 * webMethods comes with the `pub.math:max` built-in service. Taking aside the difference that it takes a list instead of two elements, the implementation in the example has a flexibility advantage. `pub.math:max` only takes strings whereas our example also accepts instances of Long, BigInteger, etc. If a conversion to Integer was necessary, it'd be performed automatically. As you'd expect, if a value can't be converted, an exception is raised.
 
-* In the example, both input variables are mandatory and _null_ is not accepted. This may be desired in certain cases; in other cases, more lenient `get*` methods may be more appropriate.
+* In the example, both input variables are mandatory and _null_ is not accepted, as enforced by the `getNonNullVal` method. This may be desired in certain cases; in other cases, more lenient `get*` methods may be more appropriate.
 
