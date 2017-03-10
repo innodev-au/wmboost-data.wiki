@@ -61,7 +61,7 @@ You're now ready to run the service to try it in action. If you enter 8 and 3 as
 
 ![Results](resources/img/quick_start_results.png)
 
-That's it. You've implemented your first service with wmboost-data!
+That's it. You've just implemented your first service with wmboost-data!
 
 ## About the Example
 
