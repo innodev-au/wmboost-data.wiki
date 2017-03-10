@@ -57,4 +57,6 @@ import au.com.innodev.wmboost.data.preset.Documents;
 
 Save the changes to the service. 
 
-You're now ready to run the service to try it in action.
+You're now ready to run the service to try it in action. If you enter 8 and 3 as the input, you'll get this:
+
+![Results](resources/img/quick_start_results.png)
