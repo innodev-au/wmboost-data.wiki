@@ -1,3 +1,5 @@
+The following steps show how to create a Java service for getting the maximum of two numbers. At the same time, it shows how to set up the library in a new Integration Server package.
+
 ## Pre-Requisites
 
 You'll need access to Designer and access to the filesystem where Integration Server is installed.
