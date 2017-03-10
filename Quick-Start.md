@@ -28,7 +28,7 @@ In this example, we'll implement a Java service that returns the maximum of two 
 
 Go to Designer and locate the _Example1_ package. Create a new folder named _example1_. Inside it, create a new Java service called _maxInt_. Go to the Input/Output tab to add _num1_ and _num2_ as two input strings and _max_ as an output string.
 
-![I O](resources/img/quick_start_i_o.png)
+![I O](resources/img/quick_start_io.png)
 
 In Designer, go to the Java perspective. Locate the Java project for the _Example1_ package. Get the JAR files you downloaded previously and copy them into the _lib_ folder inside the _Example1_ java project.
 
@@ -50,6 +50,7 @@ public static final void maxInt(IData pipeline) throws ServiceException {
 then add the appropriate source code imports at the top of the Java file:
 
 ```java
+// other imports...
 import au.com.innodev.wmboost.data.Document;
 import au.com.innodev.wmboost.data.preset.Documents;
 ```
