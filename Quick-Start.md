@@ -26,7 +26,7 @@ On the webMethods server, copy the downloaded JAR files into the `code/jars` fol
 
 In this example, we'll implement a Java service that returns the maximum of two numbers. The result is returned in a string variable.
 
-Go to Designer and locate the _Example1_ package. Create a new folder named _example1_. Inside it, create a new Java service called _addNumToList_. Go to the Input/Output tab to add add _num1_ and _num2_ as two input strings and _max_ as an output string.
+Go to Designer and locate the _Example1_ package. Create a new folder named _example1_. Inside it, create a new Java service called _maxInt_. Go to the Input/Output tab to add _num1_ and _num2_ as two input strings and _max_ as an output string.
 
 ![I O](resources/img/quick_start_i_o.png)
 
@@ -34,15 +34,15 @@ In Designer, go to the Java perspective. Locate the Java project for the _Exampl
 
 ![Lib](resources/img/quick_start_lib.png)
 
-Go back to the Service Development perspective and select the Java service you created. Switch to the _Source_ tab and copy the following code inside the _addNumToList_ method:
+Go back to the Service Development perspective and select the Java service you created. Switch to the _Source_ tab and copy the following code inside the _max_ method:
 ```java
-public static final void addNumToList(IData pipeline) throws ServiceException {
+public static final void maxInt(IData pipeline) throws ServiceException {
   Document pipeDoc = Documents.wrap(pipeline);
 
   int num1 = pipeDoc.intEntry("num1").getNonNullVal();
   int num2 = pipeDoc.intEntry("num2").getNonNullVal();
 
-  int max = Math.max(num1, num2); 
+  int max = java.lang.Math.max(num1, num2); 
   pipeDoc.stringEntry("max").putConverted(max);
 }
 ```
