@@ -61,6 +61,9 @@ You're now ready to run the service to try it in action. If you enter 8 and 3 as
 
 ## About the Example
 
-* Integers are used because they are very popular. If you expect larger numbers, another type such as long or even BigInteger would be more appropriate. If the value had decimal numbers, double or BigDecimal would be good choices.
+The example is mainly for illustrative purposes, but these considerations are important going further.
+
+* Integers are used in this example because they are very popular. If you expect larger numbers, another type such as long or even BigInteger would be more appropriate. If the value had decimal numbers, double or BigDecimal would be good options.
 
 * webMethods comes with the `pub.math:max` built-in service. Taking aside the difference that it takes a list instead of two elements, the implementation in the example has a flexibility advantage. `pub.math:max` only takes strings whereas our example also accepts instances of Long, BigInteger, etc. If a conversion to Integer was necessary, it'd performed automatically. As you'd expect, if a value can't be converted, an exception is raised.
+
