@@ -1,6 +1,6 @@
 ## Where to Find the Distributions
 
-Go to the [releases section] (https://github.com/innodev-au/wmboost-data/releases/).
+Go to the [releases section](https://github.com/innodev-au/wmboost-data/releases/).
 
 ## Using the Stand-alone JAR
 

@@ -4,7 +4,7 @@ It provides an abstraction on top of classes like IData and IDataUtil that is ea
 
 ## Getting Started
 
-Refer to the [Quick Start] (Quick Start) section.
+Refer to the [Quick Start](Quick-Start) section.
 
 Once you've become familiar with the basics, refer to the User Guide topics in this Wiki.
 

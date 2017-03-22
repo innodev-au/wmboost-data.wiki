@@ -6,7 +6,7 @@ You'll need access to Designer and access to the filesystem where Integration Se
 
 ## Getting the Library
 
-Go to the [releases section] (https://github.com/innodev-au/wmboost-data/releases/) and download the following JAR files:
+Go to the [releases section](https://github.com/innodev-au/wmboost-data/releases/) and download the following JAR files:
   * `wmboost-data-x-standalone.jar`
   * `wmboost-data-x-source.jar`
   * `wmboost-data-x-javadoc.jar`
