@@ -1,4 +1,4 @@
-* [Home] (Home)
+* [Home](Home)
 * [Quick Start] (Quick Start)
 * [Motivation] (Motivation)
 * User Guide  
